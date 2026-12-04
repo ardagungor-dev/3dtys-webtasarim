@@ -1,0 +1,530 @@
+<!doctype html>
+
+<html
+  lang="tr"
+  class="light-style layout-menu-fixed layout-compact"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ürün Yönetimi | 3DTYS Yönetim</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/katman/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+    <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+    <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="../assets/css/katman.css" />
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+    <script src="../assets/js/config.js"></script>
+  </head>
+
+  <body>
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <div class="app-brand demo">
+            <a href="index.html" class="app-brand-link">
+              <span class="app-brand-logo demo kt-brand-mark"><svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg></span>
+              <span class="app-brand-text demo menu-text fw-bold ms-2">3DTYS Panel</span>
+            </a>
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto">
+              <i class="bx bx-chevron-left d-block d-xl-none align-middle"></i>
+            </a>
+          </div>
+          <div class="menu-divider mt-0"></div>
+          <div class="menu-inner-shadow"></div>
+          <ul class="menu-inner py-1">
+          <li class="menu-item">
+            <a href="index.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-home-smile"></i>
+              <div class="text-truncate" data-i18n="Gösterge Paneli">Gösterge Paneli</div>
+              
+            </a>
+          </li>
+          <li class="menu-item active open">
+            <a href="urunler.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-package"></i>
+              <div class="text-truncate" data-i18n="Ürün Yönetimi">Ürün Yönetimi</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="duyurular.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-megaphone"></i>
+              <div class="text-truncate" data-i18n="Duyuru Yönetimi">Duyuru Yönetimi</div>
+              <span class="badge rounded-pill bg-danger ms-auto">3</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="mesajlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-envelope"></i>
+              <div class="text-truncate" data-i18n="Mesaj Kutusu">Mesaj Kutusu</div>
+              <span class="badge rounded-pill bg-danger ms-auto">6</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="ayarlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-cog"></i>
+              <div class="text-truncate" data-i18n="Site Ayarları">Site Ayarları</div>
+              
+            </a>
+          </li>
+            <li class="menu-header mt-3"><span class="menu-header-text">Site</span></li>
+            <li class="menu-item">
+              <a href="../index.html" class="menu-link" target="_blank">
+                <i class="menu-icon tf-icons bx bx-monitor"></i>
+                <div class="text-truncate">Siteyi Görüntüle</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="giris.html" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-log-out"></i>
+                <div class="text-truncate">Çıkış</div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Layout page -->
+        <div class="layout-page">
+        <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme" id="layout-navbar">
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)" aria-label="Menüyü aç/kapat">
+              <i class="bx bx-menu bx-sm"></i>
+            </a>
+          </div>
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <div class="navbar-nav align-items-center">
+              <div class="nav-item d-flex align-items-center">
+                <i class="bx bx-search fs-4 lh-0"></i>
+                <input type="text" class="form-control border-0 shadow-none ps-1 ps-sm-2" placeholder="Panelde ara..."
+                       aria-label="Panelde ara..." />
+              </div>
+            </div>
+            <ul class="navbar-nav flex-row align-items-center ms-auto">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle hide-arrow p-0" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="position-relative d-inline-block">
+                    <i class="bx bx-bell bx-md"></i>
+                    <span class="badge rounded-pill badge-notifications badge-notifications-dot bg-danger"></span>
+                  </span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><h6 class="dropdown-header">Bildirimler</h6></li>
+                  <li><a class="dropdown-item" href="mesajlar.html">6 yeni müşteri mesajı</a></li>
+                  <li><a class="dropdown-item" href="urunler.html">3 üründe stok kritik</a></li>
+                  <li><a class="dropdown-item" href="duyurular.html">1 duyuru taslakta bekliyor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown ms-3">
+                <a class="nav-link dropdown-toggle hide-arrow p-0 d-flex align-items-center gap-2" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="avatar avatar-sm bg-label-primary"><span class="avatar-initial rounded-circle bg-label-primary">YÖ</span></span>
+                  <span class="d-none d-xl-inline">Yönetici</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-user me-2"></i>Profilim</a></li>
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-cog me-2"></i>Ayarlar</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="giris.html"><i class="bx bx-log-out me-2"></i>Çıkış</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+          <!-- Content wrapper -->
+          <div class="content-wrapper">
+            <!-- Content -->
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                  <h4 class="py-3 mb-1"><span class="text-muted fw-light">Yönetim /</span> Ürün Yönetimi</h4>
+                  <p class="text-muted mb-0">Ön yüzdeki ürün sayfalarının içeriği buradan yönetilir.</p>
+                </div>
+                <div class="d-flex gap-2"></div>
+              </div>
+              <div class="row g-4">                <div class="col-lg-8">
+                  <div class="card">
+                    <div class="card-header"><h5 class="mb-0">Ürünler (12)</h5></div>
+                    <div class="table-responsive">
+                      <table class="table table-hover mb-0">
+                        <thead>
+                          <tr>
+                            <th>Ürün</th><th>Kategori</th><th>Fiyat</th><th>Stok</th><th>Yayında</th><th>İşlem</th>
+                          </tr>
+                        </thead>
+                        <tbody class="table-border-bottom-0">
+                    <tr data-ad="Katman K40 Pro" data-fiyat="18499">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-k40-pro.svg" alt="Katman K40 Pro" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Katman K40 Pro</div>
+                            <small class="text-muted">3D Yazıcı</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-primary">yazici</span></td>
+                      <td>18.499 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">42</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Katman K40 Pro yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Katman Photon D2" data-fiyat="14999">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-photon-d2.svg" alt="Katman Photon D2" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Katman Photon D2</div>
+                            <small class="text-muted">Rezin (MSLA) Yazıcı</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-primary">yazici</span></td>
+                      <td>14.999 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">32</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Katman Photon D2 yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="PLA+ Filament 10'lu Set" data-fiyat="3290">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-pla-set-10.svg" alt="PLA+ Filament 10'lu Set" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">PLA+ Filament 10'lu Set</div>
+                            <small class="text-muted">Filament Seti</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-info">filament</span></td>
+                      <td>3.290 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">13</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="PLA+ Filament 10'lu Set yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Katman K20 Mini" data-fiyat="8999">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-k20-mini.svg" alt="Katman K20 Mini" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Katman K20 Mini</div>
+                            <small class="text-muted">3D Yazıcı</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-primary">yazici</span></td>
+                      <td>8.999 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">33</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Katman K20 Mini yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Katman P1 Duo" data-fiyat="27499">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-p1-duo.svg" alt="Katman P1 Duo" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Katman P1 Duo</div>
+                            <small class="text-muted">IDEX Çift Extruder</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-primary">yazici</span></td>
+                      <td>27.499 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">26</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Katman P1 Duo yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="PETG 4'lü Temel Set" data-fiyat="1890">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-petg-set.svg" alt="PETG 4'lü Temel Set" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">PETG 4'lü Temel Set</div>
+                            <small class="text-muted">Filament Seti</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-info">filament</span></td>
+                      <td>1.890 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">42</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="PETG 4'lü Temel Set yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="ABS Pro 2'li Paket" data-fiyat="1240">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-abs-pro.svg" alt="ABS Pro 2'li Paket" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">ABS Pro 2'li Paket</div>
+                            <small class="text-muted">Filament</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-info">filament</span></td>
+                      <td>1.240 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">49</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="ABS Pro 2'li Paket yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="TPU 95A Esnek Filament" data-fiyat="899">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-tpu-flex.svg" alt="TPU 95A Esnek Filament" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">TPU 95A Esnek Filament</div>
+                            <small class="text-muted">Filament</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-info">filament</span></td>
+                      <td>899 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">50</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="TPU 95A Esnek Filament yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Manyetik PEI Baskı Plakası" data-fiyat="749">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-pei-plaka.svg" alt="Manyetik PEI Baskı Plakası" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Manyetik PEI Baskı Plakası</div>
+                            <small class="text-muted">Aksesuar</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-warning">aksesuar</span></td>
+                      <td>749 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">22</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Manyetik PEI Baskı Plakası yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Sertleştirilmiş Çelik Nozul Seti (12'li)" data-fiyat="429">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-nozul-set.svg" alt="Sertleştirilmiş Çelik Nozul Seti (12'li)" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Sertleştirilmiş Çelik Nozul Seti (12'li)</div>
+                            <small class="text-muted">Aksesuar</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-warning">aksesuar</span></td>
+                      <td>429 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">51</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Sertleştirilmiş Çelik Nozul Seti (12'li) yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Karbon Hava Filtre Kiti" data-fiyat="599">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-filtre-kit.svg" alt="Karbon Hava Filtre Kiti" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Karbon Hava Filtre Kiti</div>
+                            <small class="text-muted">Aksesuar</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-warning">aksesuar</span></td>
+                      <td>599 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">37</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Karbon Hava Filtre Kiti yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-ad="Yazıcı Bakım Kiti" data-fiyat="389">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <img src="../assets/img/katman/urun-bakim-kiti.svg" alt="Yazıcı Bakım Kiti" class="rounded me-3 kt-tablo-img" />
+                          <div>
+                            <div class="fw-semibold">Yazıcı Bakım Kiti</div>
+                            <small class="text-muted">Aksesuar</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-warning">aksesuar</span></td>
+                      <td>389 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">45</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Yazıcı Bakım Kiti yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="urun" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="card">
+                    <div class="card-header"><h5 class="mb-0"><i class='bx bx-plus-circle me-1'></i>Yeni Ürün Ekle</h5></div>
+                    <div class="card-body">
+                      <form class="kt-admin-form" data-form-adi="Ürün" novalidate>
+                        <div class="mb-3">
+                          <label for="uAd" class="form-label">Ürün Adı <span class="text-danger">*</span></label>
+                          <input type="text" class="form-control" id="uAd" required placeholder="Örn: Katman K50 Ultra" />
+                        </div>
+                        <div class="row g-3 mb-3">
+                          <div class="col-6">
+                            <label for="uKat" class="form-label">Kategori</label>
+                            <select id="uKat" class="form-select">
+                              <option>3D Yazıcı</option><option>Filament</option><option>Aksesuar</option>
+                            </select>
+                          </div>
+                          <div class="col-6">
+                            <label for="uBadge" class="form-label">Etiket</label>
+                            <input type="text" class="form-control" id="uBadge" placeholder="Örn: Yeni" />
+                          </div>
+                          <div class="col-6">
+                            <label for="uFiyat" class="form-label">Fiyat (₺) <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="uFiyat" required min="0" placeholder="0" />
+                          </div>
+                          <div class="col-6">
+                            <label for="uStok" class="form-label">Stok <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="uStok" required min="0" placeholder="0" />
+                          </div>
+                        </div>
+                        <div class="mb-3">
+                          <label for="uAciklama" class="form-label">Kısa Açıklama</label>
+                          <textarea class="form-control" id="uAciklama" rows="3" placeholder="Ürün özet metni..."></textarea>
+                        </div>
+                        <div class="mb-3">
+                          <label for="uGorsel" class="form-label">Ürün Görseli</label>
+                          <input type="file" class="form-control" id="uGorsel" accept=".jpg,.jpeg,.png,.webp" />
+                          <small class="text-muted">JPG / PNG — görsel yüklenip ürün kartına bağlanır.</small>
+                        </div>
+                        <div class="mb-3">
+                          <label class="form-label d-block">Durum</label>
+                          <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="uDurum" id="uYayinda" checked />
+                            <label class="form-check-label" for="uYayinda">Yayında</label>
+                          </div>
+                          <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="uDurum" id="uTaslak" />
+                            <label class="form-check-label" for="uTaslak">Taslak</label>
+                          </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100"><i class='bx bx-save me-1'></i>Ürünü Kaydet</button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- / Content -->
+            <footer class="content-footer footer bg-footer-theme">
+              <div class="container-xxl footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
+                <div class="mb-2 mb-md-0">
+                  © <span class="kt-year">2026</span> 3DTYS — Yönetim Paneli (TBL303 projesi), made with ❤️ by
+                  <a href="https://themeselection.com" target="_blank" class="footer-link">ThemeSelection</a>
+                </div>
+                <div class="d-none d-lg-inline-block">
+                  <a href="../index.html" class="footer-link me-4" target="_blank">Siteyi Görüntüle</a>
+                  <a href="https://themeselection.com/license/" class="footer-link" target="_blank">License</a>
+                </div>
+              </div>
+            </footer>
+            <div class="content-backdrop fade"></div>
+          </div>
+          <!-- Content wrapper -->
+        </div>
+        <!-- / Layout page -->
+      </div>
+
+      <!-- Overlay -->
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+    <!-- / Layout wrapper -->
+    <script src="../assets/vendor/libs/popper/popper.js"></script>
+    <script src="../assets/vendor/js/bootstrap.js"></script>
+    <script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="../assets/vendor/js/menu.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/katman-admin.js"></script>
+  </body>
+</html>

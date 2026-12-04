@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3DTYS — 3D Yazıcı ve Filament | 3DTYS</title>
+    <meta name="description" content="3DTYS: Kocaeli merkezli 3D yazıcı ve filament üreticisi. FDM ve rezin yazıcılar, 42 renk filament, aksesuar ve Türkiye geneli servis." />
+    <meta property="og:title" content="3DTYS — 3D Yazıcı ve Filament | 3DTYS" />
+    <meta property="og:description" content="3DTYS: Kocaeli merkezli 3D yazıcı ve filament üreticisi. FDM ve rezin yazıcılar, 42 renk filament, aksesuar ve Türkiye geneli servis." />
+    <link rel="icon" type="image/svg+xml" href="assets/img/katman/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/vendor/fonts/iconify-icons.css" />
+    <link rel="stylesheet" href="assets/vendor/css/core.css" />
+    <link rel="stylesheet" href="assets/css/katman.css" />
+    <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+  </head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<nav class="navbar navbar-expand-lg kt-nav sticky-top" aria-label="Ana menü">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg><span class="kt-brand-text">3DTYS</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#anaMenu"
+            aria-controls="anaMenu" aria-expanded="false" aria-label="Menüyü aç/kapat">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="anaMenu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+      <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Ana Sayfa</a></li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button"
+           data-bs-toggle="dropdown" aria-expanded="false">Ürünlerimiz</a>
+        <ul class="dropdown-menu">
+<li><a class="dropdown-item" href="urunlerimiz.html" aria-current="false">Tüm Ürünlerimiz</a></li><li><a class="dropdown-item" href="urunler-3d-yazicilar.html" aria-current="false">3D Yazıcılar</a></li><li><a class="dropdown-item" href="urunler-filamentler.html" aria-current="false">Filamentler</a></li><li><a class="dropdown-item" href="urunler-aksesuarlar.html" aria-current="false">Aksesuarlar & Parçalar</a></li>
+        </ul>
+      </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" role="button"
+           data-bs-toggle="dropdown" aria-expanded="false">Birimlerimiz</a>
+        <ul class="dropdown-menu">
+<li><a class="dropdown-item" href="birimlerimiz.html" aria-current="false">Tüm Birimler</a></li><li><a class="dropdown-item" href="birim-satis.html" aria-current="false">Satış Birimi</a></li><li><a class="dropdown-item" href="birim-teknik-servis.html" aria-current="false">Teknik Servis Birimi</a></li><li><a class="dropdown-item" href="birim-atolye.html" aria-current="false">Atölye & Eğitim Birimi</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="hakkimizda.html" aria-current="false">Hakkımızda</a></li>
+      <li class="nav-item"><a class="nav-link" href="misyon-vizyon.html" aria-current="false">Misyon-Vizyon</a></li>
+      <li class="nav-item"><a class="nav-link" href="rakamlarla-3dtys.html" aria-current="false">Rakamlarla 3DTYS</a></li>
+      <li class="nav-item"><a class="nav-link" href="iletisim.html" aria-current="false">İletişim</a></li>
+      </ul>
+      <a href="yonetim/giris.html" class="btn kt-btn-ghost btn-sm d-none d-lg-inline-flex">
+        <i class='bx bx-lock-alt me-1'></i>Yönetim Paneli
+      </a>
+    </div>
+  </div>
+</nav>
+  <main id="icerik">
+    <!-- Ana slider: otomatik ilerler, slaytlar ürün detayına gider -->
+    <section class="kt-hero" aria-label="Öne çıkan ürünler">
+      <div id="ktHero" class="carousel slide" data-bs-ride="carousel" data-bs-touch="true">
+        <div class="carousel-indicators"><button type="button" data-bs-target="#ktHero" data-bs-slide-to="0" class="active" aria-label="Slayt 1: Katman K40 Pro"></button><button type="button" data-bs-target="#ktHero" data-bs-slide-to="1" aria-label="Slayt 2: Katman Photon D2"></button><button type="button" data-bs-target="#ktHero" data-bs-slide-to="2" aria-label="Slayt 3: PLA+ Filament 10'lu Set"></button></div>
+        <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="5000">
+        <div class="kt-slide">
+          <div class="container">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6 kt-slide-caption">
+                <span class="badge rounded-pill bg-light text-dark mb-2">Yeni</span>
+                <h1 class="kt-slide-baslik">Katman K40 Pro</h1>
+                <p class="kt-slide-metin">500 mm/s baskı hızı, otomatik seviyeleme ve 400×400×480 mm devasa hacmiyle amiral gemisi FDM yazıcı.</p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-4">
+                  <span class="kt-slide-fiyat">18.499 ₺</span>
+                  <span class="kt-slide-fiyat-eski">21.999 ₺</span><span class="kt-slide-indirim">%16 indirim</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="urun-k40-pro.html" class="btn btn-light btn-lg kt-slide-btn">
+                    <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+                  </a>
+                  <a href="iletisim.html" class="btn btn-outline-light btn-lg kt-slide-btn">Bize Ulaşın</a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <a href="urun-k40-pro.html" class="d-block text-center" aria-label="Katman K40 Pro detay sayfasına git">
+                  <img src="assets/img/foto/k40-pro.jpg" class="kt-slide-img" alt="Katman K40 Pro ürün görseli" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="5000">
+        <div class="kt-slide">
+          <div class="container">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6 kt-slide-caption">
+                <span class="badge rounded-pill bg-light text-dark mb-2">8K Çözünürlük</span>
+                <h1 class="kt-slide-baslik">Katman Photon D2</h1>
+                <p class="kt-slide-metin">10,3" 8K mono LCD ekranı ile kuyumcu seviyesinde detay üreten MSLA rezin yazıcı.</p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-4">
+                  <span class="kt-slide-fiyat">14.999 ₺</span>
+                  
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="urun-photon-d2.html" class="btn btn-light btn-lg kt-slide-btn">
+                    <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+                  </a>
+                  <a href="iletisim.html" class="btn btn-outline-light btn-lg kt-slide-btn">Bize Ulaşın</a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <a href="urun-photon-d2.html" class="d-block text-center" aria-label="Katman Photon D2 detay sayfasına git">
+                  <img src="assets/img/foto/photon-d2.jpg" class="kt-slide-img" alt="Katman Photon D2 ürün görseli" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item" data-bs-interval="5000">
+        <div class="kt-slide">
+          <div class="container">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-6 kt-slide-caption">
+                <span class="badge rounded-pill bg-light text-dark mb-2">Çok Satan</span>
+                <h1 class="kt-slide-baslik">PLA+ Filament 10'lu Set</h1>
+                <p class="kt-slide-metin">20 sıcak renkten seçilmiş 10 spool PLA+; 1,75 mm ± 0,03 mm tolerans, 1 kg tambur.</p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-4">
+                  <span class="kt-slide-fiyat">3.290 ₺</span>
+                  <span class="kt-slide-fiyat-eski">3.990 ₺</span><span class="kt-slide-indirim">%18 indirim</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="urun-pla-set-10.html" class="btn btn-light btn-lg kt-slide-btn">
+                    <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+                  </a>
+                  <a href="iletisim.html" class="btn btn-outline-light btn-lg kt-slide-btn">Bize Ulaşın</a>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <a href="urun-pla-set-10.html" class="d-block text-center" aria-label="PLA+ Filament 10'lu Set detay sayfasına git">
+                  <img src="assets/img/foto/pla-set-10.jpg" class="kt-slide-img" alt="PLA+ Filament 10'lu Set ürün görseli" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#ktHero" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Önceki slayt</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#ktHero" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Sonraki slayt</span>
+        </button>
+      </div>
+    </section>
+    <!-- Ürün kategorileri -->
+    <section class="kt-section">
+      <div class="container">
+        <div class="kt-section-head reveal">
+          <span class="kt-section-etiket">ÜRÜNLERİMİZ</span>
+          <h2 class="kt-section-baslik">Üç Kategori, Sonsuz Olasılık</h2>
+        </div>
+        <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <a href="urunler-3d-yazicilar.html" class="card kt-kat-card h-100 reveal">
+          <div class="card-body">
+            <div class="kt-kat-ikon"><i class='bx bx-printer'></i></div>
+            <h5 class="card-title">3D Yazıcılar</h5>
+            <p class="card-text text-muted">FDM ve MSLA rezin yazıcılar; masaüstünden üretim hattına.</p>
+            <span class="kt-kat-link">İncele <i class='bx bx-right-arrow-alt'></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="urunler-filamentler.html" class="card kt-kat-card h-100 reveal">
+          <div class="card-body">
+            <div class="kt-kat-ikon"><i class='bx bx-circle-quarter'></i></div>
+            <h5 class="card-title">Filamentler</h5>
+            <p class="card-text text-muted">PLA+, PETG, ABS Pro ve TPU; 42 renk, vakumlu ambalaj.</p>
+            <span class="kt-kat-link">İncele <i class='bx bx-right-arrow-alt'></i></span>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="urunler-aksesuarlar.html" class="card kt-kat-card h-100 reveal">
+          <div class="card-body">
+            <div class="kt-kat-ikon"><i class='bx bx-wrench'></i></div>
+            <h5 class="card-title">Aksesuarlar & Yedek Parçalar</h5>
+            <p class="card-text text-muted">PEI plakalar, nozullar, filtre kitleri ve bakım setleri.</p>
+            <span class="kt-kat-link">İncele <i class='bx bx-right-arrow-alt'></i></span>
+          </div>
+        </a>
+      </div>
+        </div>
+      </div>
+    </section>
+    <!-- Duyurular / Fırsatlar / Kampanyalar (en az 5 duyuru, modal detay) -->
+    <section class="kt-section" id="duyurular">
+      <div class="container">
+        <div class="kt-section-head reveal">
+          <span class="kt-section-etiket">GÜNCEL</span>
+          <h2 class="kt-section-baslik">Duyurular & Kampanyalar</h2>
+          <p class="kt-section-alt">Yeni duyuruların detayını görmek için kartın üzerine tıklayın.</p>
+        </div>
+        <div class="row g-4">
+      <div class="col-md-6 col-xl-4" data-duyuru-tipi="kampanya">
+        <article class="card kt-duyuru-card h-100 reveal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill bg-label-danger text-capitalize">kampanya</span>
+              <small class="text-muted"><i class='bx bx-calendar me-1'></i>1 Aralık 2026</small>
+            </div>
+            <h5 class="card-title mb-2">K40 Pro Lansmanı: %15 İndirim + Hediye Filament</h5>
+            <p class="card-text text-muted mb-3">Amiral gemimiz K40 Pro'nun lansmanına özel aralık ayı boyunca %15 indirim ve 2 spool hediye PLA+.</p>
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+                    data-bs-target="#m-k40-lansman">
+              Detayları Gör <i class='bx bx-right-arrow-alt ms-1'></i>
+            </button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-duyuru-tipi="ürün">
+        <article class="card kt-duyuru-card h-100 reveal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill bg-label-primary text-capitalize">ürün</span>
+              <small class="text-muted"><i class='bx bx-calendar me-1'></i>24 Kasım 2026</small>
+            </div>
+            <h5 class="card-title mb-2">PETG Ailesine 6 Yeni Renk Eklendi</h5>
+            <p class="card-text text-muted mb-3">Adaçayı, hardal, petrol mavisi başta olmak üzere 6 yeni PETG rengi stoklarda.</p>
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+                    data-bs-target="#m-petg-renkler">
+              Detayları Gör <i class='bx bx-right-arrow-alt ms-1'></i>
+            </button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-duyuru-tipi="etkinlik">
+        <article class="card kt-duyuru-card h-100 reveal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill bg-label-info text-capitalize">etkinlik</span>
+              <small class="text-muted"><i class='bx bx-calendar me-1'></i>15 Kasım 2026</small>
+            </div>
+            <h5 class="card-title mb-2">Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı</h5>
+            <p class="card-text text-muted mb-3">11 Aralık Cumartesi günü 12 istasyonlu atölyemizde başlangıç seviyesi eğitim; kontenjan 16 kişi.</p>
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+                    data-bs-target="#m-aralik-atolye">
+              Detayları Gör <i class='bx bx-right-arrow-alt ms-1'></i>
+            </button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-duyuru-tipi="servis">
+        <article class="card kt-duyuru-card h-100 reveal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill bg-label-warning text-capitalize">servis</span>
+              <small class="text-muted"><i class='bx bx-calendar me-1'></i>2 Kasım 2026</small>
+            </div>
+            <h5 class="card-title mb-2">Yazıcı Bakım Hizmetinde %20 Kış Kampanyası</h5>
+            <p class="card-text text-muted mb-3">Tüm marka yazıcılarda periyodik bakım hizmeti aralık–şubat arasında %20 indirimli.</p>
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+                    data-bs-target="#m-bakim-kampanya">
+              Detayları Gör <i class='bx bx-right-arrow-alt ms-1'></i>
+            </button>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-xl-4" data-duyuru-tipi="duyuru">
+        <article class="card kt-duyuru-card h-100 reveal">
+          <div class="card-body">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge rounded-pill bg-label-success text-capitalize">duyuru</span>
+              <small class="text-muted"><i class='bx bx-calendar me-1'></i>20 Ekim 2026</small>
+            </div>
+            <h5 class="card-title mb-2">1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo</h5>
+            <p class="card-text text-muted mb-3">Türkiye'nin her yerine 1.500 ₺ ve üzeri filament ve aksesuar siparişlerinde kargo bedava.</p>
+            <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal"
+                    data-bs-target="#m-kargo-ucretsiz">
+              Detayları Gör <i class='bx bx-right-arrow-alt ms-1'></i>
+            </button>
+          </div>
+        </article>
+      </div>
+        </div>
+
+      <div class="text-center mt-4">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-lg kt-daha-fazla">
+          Daha Fazla <i class='bx bx-chevron-right ms-1'></i>
+        </a>
+      </div>
+      </div>
+
+<!-- Duyuru modalı: K40 Pro Lansmanı: %15 İndirim + Hediye Filament -->
+<div class="modal fade" id="m-k40-lansman" tabindex="-1" aria-labelledby="m-k40-lansman-b" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="m-k40-lansman-b">K40 Pro Lansmanı: %15 İndirim + Hediye Filament</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill bg-label-danger text-capitalize">kampanya</span>
+          <span class="badge rounded-pill bg-label-dark"><i class="bx bx-calendar me-1"></i>1 Aralık 2026</span>
+        </div>
+        <p class="mb-2">Yeni amiral gemimiz K40 Pro, 1 Aralık itibarıyla tüm 3DTYS satış noktalarında ve online mağazamızda satışa sunuldu. Lansmana özel kampanya kapsamında 31 Aralık 2026'ya kadar verilecek siparişlerde %15 lansman indirimi uygulanır ve her K40 Pro siparişine 2 spool hediye PLA+ filament eklenir. Kampanya kodu: K40GEO. Stoğun yalnızca sınırlı bir bölümü kalan bayilerimiz için erken sipariş öneririz.</p>
+        <h6 class="mt-4 mb-2"><i class='bx bx-paperclip me-1'></i>Ek Dosyalar</h6>
+        <div class="d-flex flex-wrap gap-2"><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>k40-pro-kampanya.pdf<span class="kt-ek-ext">PDF</span></span><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>k40-lansman-banner.jpg<span class="kt-ek-ext">JPG</span></span></div>
+      </div>
+      <div class="modal-footer">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-sm">Tüm Duyurular</a>
+        <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Duyuru modalı: PETG Ailesine 6 Yeni Renk Eklendi -->
+<div class="modal fade" id="m-petg-renkler" tabindex="-1" aria-labelledby="m-petg-renkler-b" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="m-petg-renkler-b">PETG Ailesine 6 Yeni Renk Eklendi</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill bg-label-primary text-capitalize">ürün</span>
+          <span class="badge rounded-pill bg-label-dark"><i class="bx bx-calendar me-1"></i>24 Kasım 2026</span>
+        </div>
+        <p class="mb-2">En çok tercih edilen teknik filamentimiz PETG'nin renk ailesi 6 yeni tonla genişledi: adaçayı, hardal, petrol mavisi, kiremit, pudra ve duman beyazı. Tüm yeni renkler aynı gıda ile temas uyumlu granülden üretilmiş olup 1,75 mm ± 0,04 mm tolerans garantisindedir. Renk kartelası ek dosyasında; mağazamızdaki 4'lü PETG setlerinde yeni renkleri seçebilirsiniz.</p>
+        <h6 class="mt-4 mb-2"><i class='bx bx-paperclip me-1'></i>Ek Dosyalar</h6>
+        <div class="d-flex flex-wrap gap-2"><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>petg-renk-kartelasi.pdf<span class="kt-ek-ext">PDF</span></span><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>petg-urun-listesi.docx<span class="kt-ek-ext">DOC</span></span></div>
+      </div>
+      <div class="modal-footer">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-sm">Tüm Duyurular</a>
+        <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Duyuru modalı: Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı -->
+<div class="modal fade" id="m-aralik-atolye" tabindex="-1" aria-labelledby="m-aralik-atolye-b" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="m-aralik-atolye-b">Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill bg-label-info text-capitalize">etkinlik</span>
+          <span class="badge rounded-pill bg-label-dark"><i class="bx bx-calendar me-1"></i>15 Kasım 2026</span>
+        </div>
+        <p class="mb-2">Atölye & Eğitim Birimimizin düzenlediği başlangıç seviyesi 3D baskı atölyesi 11 Aralık Cumartesi 10.00–16.00 saatleri arasında Teknopark kampüsümüzdeki 12 istasyonlu atölyede gerçekleşecek. Katılımcılar kendi ilk baskılarını üretip eve götürecek. Kontenjan 16 kişidir, ücret 750 ₺ olup K40 sahiplerine %50 indirim uygulanır. Kayıt için satış birimimizle iletişime geçebilirsiniz.</p>
+        <h6 class="mt-4 mb-2"><i class='bx bx-paperclip me-1'></i>Ek Dosyalar</h6>
+        <div class="d-flex flex-wrap gap-2"><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>atolye-programi.docx<span class="kt-ek-ext">DOC</span></span><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>atolye-afis.jpg<span class="kt-ek-ext">JPG</span></span></div>
+      </div>
+      <div class="modal-footer">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-sm">Tüm Duyurular</a>
+        <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Duyuru modalı: Yazıcı Bakım Hizmetinde %20 Kış Kampanyası -->
+<div class="modal fade" id="m-bakim-kampanya" tabindex="-1" aria-labelledby="m-bakim-kampanya-b" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="m-bakim-kampanya-b">Yazıcı Bakım Hizmetinde %20 Kış Kampanyası</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill bg-label-warning text-capitalize">servis</span>
+          <span class="badge rounded-pill bg-label-dark"><i class="bx bx-calendar me-1"></i>2 Kasım 2026</span>
+        </div>
+        <p class="mb-2">Teknik Servis Birimimiz, kış aylarında baskı yoğunluğu artan kullanıcılar için periyodik bakım hizmetinde %20 kampanya başlattı. Bakım kapsamında mekanik kalibrasyon, nozul değişimi, yatak yağlama ve 1 saatlik test baskısı yer alır. Kargonuzla gönderdiğiniz yazıcılar 48 saat içinde sevk edilir; hizmet Kocaeli dışına kargo ile de sağlanır.</p>
+        <h6 class="mt-4 mb-2"><i class='bx bx-paperclip me-1'></i>Ek Dosyalar</h6>
+        <div class="d-flex flex-wrap gap-2"><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>bakim-kampanya.pdf<span class="kt-ek-ext">PDF</span></span></div>
+      </div>
+      <div class="modal-footer">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-sm">Tüm Duyurular</a>
+        <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Duyuru modalı: 1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo -->
+<div class="modal fade" id="m-kargo-ucretsiz" tabindex="-1" aria-labelledby="m-kargo-ucretsiz-b" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="m-kargo-ucretsiz-b">1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge rounded-pill bg-label-success text-capitalize">duyuru</span>
+          <span class="badge rounded-pill bg-label-dark"><i class="bx bx-calendar me-1"></i>20 Ekim 2026</span>
+        </div>
+        <p class="mb-2">Filament ve aksesuar kategorilerinde 1.500 ₺ ve üzeri tüm siparişlerde kargo ücretsizdir. Yazıcı siparişlerinde sigortalı taşıma ve kurulum eğitimi her zaman dahildir. Siparişler 17.00'ye kadar aynı gün, sonrasında ilk iş gününde kargoya teslim edilir.</p>
+        <h6 class="mt-4 mb-2"><i class='bx bx-paperclip me-1'></i>Ek Dosyalar</h6>
+        <div class="d-flex flex-wrap gap-2"><span class="kt-ek-chip"><i class="bx bx-file-blank me-1"></i>kargo-duyurusu.pdf<span class="kt-ek-ext">PDF</span></span></div>
+      </div>
+      <div class="modal-footer">
+        <a href="duyurular.html" class="btn btn-outline-primary btn-sm">Tüm Duyurular</a>
+        <button type="button" class="btn btn-primary btn-sm" data-bs-dismiss="modal">Kapat</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </section>
+    <!-- Öne çıkan ürünler -->
+    <section class="kt-section kt-section-alt-bg">
+      <div class="container">
+        <div class="kt-section-head reveal">
+          <span class="kt-section-etiket">VİTRİN</span>
+          <h2 class="kt-section-baslik">Öne Çıkan Ürünler</h2>
+          <p class="kt-section-alt">Atölyemizde test edilmiş, en çok tercih edilen ürünlerimiz.</p>
+        </div>
+        <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <article class="card kt-urun-card h-100 reveal">
+            <a href="urun-k40-pro.html" class="kt-urun-img-wrap" aria-label="Katman K40 Pro detay sayfası">
+              <img src="assets/img/foto/k40-pro.jpg" class="kt-urun-img" alt="Katman K40 Pro görseli" loading="lazy" />
+              <span class="badge rounded-pill bg-primary kt-urun-badge">Yeni</span>
+            </a>
+            <div class="card-body d-flex flex-column">
+              <small class="text-muted text-uppercase fw-semibold kt-urun-kat">3D Yazıcı</small>
+              <h5 class="card-title mt-1 mb-2"><a href="urun-k40-pro.html" class="kt-urun-baslik">Katman K40 Pro</a></h5>
+              <p class="card-text text-muted small flex-grow-1">500 mm/s baskı hızı, otomatik seviyeleme ve 400×400×480 mm devasa hacmiyle amiral gemisi FDM yazıcı.</p>
+              <div class="d-flex align-items-center justify-content-between mt-2">
+                <div>
+                  <span class="kt-indirim">%16 indirim</span>
+                  <span class="kt-fiyat">18.499 ₺</span>
+                  <del class="text-muted small ms-1">21.999 ₺</del>
+                </div>
+              </div>
+              <a href="urun-k40-pro.html" class="btn btn-primary w-100 mt-3">
+                <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <article class="card kt-urun-card h-100 reveal">
+            <a href="urun-pla-set-10.html" class="kt-urun-img-wrap" aria-label="PLA+ Filament 10'lu Set detay sayfası">
+              <img src="assets/img/foto/pla-set-10.jpg" class="kt-urun-img" alt="PLA+ Filament 10'lu Set görseli" loading="lazy" />
+              <span class="badge rounded-pill bg-primary kt-urun-badge">Çok Satan</span>
+            </a>
+            <div class="card-body d-flex flex-column">
+              <small class="text-muted text-uppercase fw-semibold kt-urun-kat">Filament Seti</small>
+              <h5 class="card-title mt-1 mb-2"><a href="urun-pla-set-10.html" class="kt-urun-baslik">PLA+ Filament 10'lu Set</a></h5>
+              <p class="card-text text-muted small flex-grow-1">20 sıcak renkten seçilmiş 10 spool PLA+; 1,75 mm ± 0,03 mm tolerans, 1 kg tambur.</p>
+              <div class="d-flex align-items-center justify-content-between mt-2">
+                <div>
+                  <span class="kt-indirim">%18 indirim</span>
+                  <span class="kt-fiyat">3.290 ₺</span>
+                  <del class="text-muted small ms-1">3.990 ₺</del>
+                </div>
+              </div>
+              <a href="urun-pla-set-10.html" class="btn btn-primary w-100 mt-3">
+                <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <article class="card kt-urun-card h-100 reveal">
+            <a href="urun-photon-d2.html" class="kt-urun-img-wrap" aria-label="Katman Photon D2 detay sayfası">
+              <img src="assets/img/foto/photon-d2.jpg" class="kt-urun-img" alt="Katman Photon D2 görseli" loading="lazy" />
+              <span class="badge rounded-pill bg-primary kt-urun-badge">8K Çözünürlük</span>
+            </a>
+            <div class="card-body d-flex flex-column">
+              <small class="text-muted text-uppercase fw-semibold kt-urun-kat">Rezin (MSLA) Yazıcı</small>
+              <h5 class="card-title mt-1 mb-2"><a href="urun-photon-d2.html" class="kt-urun-baslik">Katman Photon D2</a></h5>
+              <p class="card-text text-muted small flex-grow-1">10,3" 8K mono LCD ekranı ile kuyumcu seviyesinde detay üreten MSLA rezin yazıcı.</p>
+              <div class="d-flex align-items-center justify-content-between mt-2">
+                <div>
+                  
+                  <span class="kt-fiyat">14.999 ₺</span>
+                  
+                </div>
+              </div>
+              <a href="urun-photon-d2.html" class="btn btn-primary w-100 mt-3">
+                <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <article class="card kt-urun-card h-100 reveal">
+            <a href="urun-pei-plaka.html" class="kt-urun-img-wrap" aria-label="Manyetik PEI Baskı Plakası detay sayfası">
+              <img src="assets/img/foto/pei-plaka.jpg" class="kt-urun-img" alt="Manyetik PEI Baskı Plakası görseli" loading="lazy" />
+              
+            </a>
+            <div class="card-body d-flex flex-column">
+              <small class="text-muted text-uppercase fw-semibold kt-urun-kat">Aksesuar</small>
+              <h5 class="card-title mt-1 mb-2"><a href="urun-pei-plaka.html" class="kt-urun-baslik">Manyetik PEI Baskı Plakası</a></h5>
+              <p class="card-text text-muted small flex-grow-1">Çift taraflı (düz + tozlu) PEI yüzey; K40 Pro ve K20 Mini ile birebir uyumlu.</p>
+              <div class="d-flex align-items-center justify-content-between mt-2">
+                <div>
+                  
+                  <span class="kt-fiyat">749 ₺</span>
+                  
+                </div>
+              </div>
+              <a href="urun-pei-plaka.html" class="btn btn-primary w-100 mt-3">
+                <i class='bx bx-show-alt me-1'></i>Ürünü İncele
+              </a>
+            </div>
+          </article>
+        </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="urunlerimiz.html" class="btn btn-primary btn-lg">
+            Tüm Ürünlerimizi Görün <i class='bx bx-chevron-right ms-1'></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- İstatistik şeridi -->
+    <section class="kt-stats-strip" aria-label="3DTYS rakamları">
+      <div class="container">
+        <div class="row g-4">      <div class="col-6 col-lg-3">
+        <div class="kt-saya reveal">
+          <span class="kt-saya-sayi"><span data-count="12400">0</span>+</span>
+          <span class="kt-saya-etiket">Tamamlanan Baskı</span>
+        </div>
+      </div>      <div class="col-6 col-lg-3">
+        <div class="kt-saya reveal">
+          <span class="kt-saya-sayi"><span data-count="3150">0</span>+</span>
+          <span class="kt-saya-etiket">Mutlu Müşteri</span>
+        </div>
+      </div>      <div class="col-6 col-lg-3">
+        <div class="kt-saya reveal">
+          <span class="kt-saya-sayi"><span data-count="41">0</span></span>
+          <span class="kt-saya-etiket">İlde Bayi Ağı</span>
+        </div>
+      </div>      <div class="col-6 col-lg-3">
+        <div class="kt-saya reveal">
+          <span class="kt-saya-sayi"><span data-count="850">0</span>+</span>
+          <span class="kt-saya-etiket">Eğitim Alan Katılımcı</span>
+        </div>
+      </div></div>
+        <p class="text-center mb-0 mt-4">
+          <a href="rakamlarla-3dtys.html" class="kt-stats-link">Rakamlarla 3DTYS — grafiklerle inceleyin <i class='bx bx-bar-chart-alt-2 ms-1'></i></a>
+        </p>
+      </div>
+    </section>
+  </main>
+<footer class="kt-footer" aria-label="Site alt bilgisi">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <a class="d-inline-flex align-items-center gap-2 mb-3 kt-footer-brand" href="index.html">
+          <svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg><span>3DTYS</span>
+        </a>
+        <p class="kt-footer-desc">
+          2021'den bu yana Kocaeli'de kendi 3D yazıcılarımızı ve filamentlerimizi üretiyor,
+          atölye eğitimleri ve Türkiye geneli servis ağımızla 3D baskıyı herkese taşıyoruz. Katman katman geleceğe.
+        </p>
+        <div class="d-flex gap-2 mt-3"><a href="#" class="kt-social" aria-label="Instagram" title="Instagram"><i class='bx bxl-instagram'></i></a><a href="#" class="kt-social" aria-label="YouTube" title="YouTube"><i class='bx bxl-youtube'></i></a><a href="#" class="kt-social" aria-label="LinkedIn" title="LinkedIn"><i class='bx bxl-linkedin'></i></a><a href="#" class="kt-social" aria-label="X (Twitter)" title="X (Twitter)"><i class='bx bxl-twitter'></i></a></div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6 class="kt-footer-title">Kurumsal</h6>
+        <ul class="kt-footer-links">
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+          <li><a href="birimlerimiz.html">Birimlerimiz</a></li>
+          <li><a href="duyurular.html">Duyurular</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6 col-6">
+        <h6 class="kt-footer-title">Ürünlerimiz</h6>
+        <ul class="kt-footer-links">
+          <li><a href="urunlerimiz.html">Tüm Ürünlerimiz</a></li>
+          <li><a href="urunler-3d-yazicilar.html">3D Yazıcılar</a></li>
+          <li><a href="urunler-filamentler.html">Filamentler</a></li>
+          <li><a href="urunler-aksesuarlar.html">Aksesuarlar & Parçalar</a></li>
+          <li><a href="rakamlarla-3dtys.html">Rakamlarla 3DTYS</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h6 class="kt-footer-title">İletişim</h6>
+        <ul class="kt-footer-contact">
+          <li><i class='bx bx-map'></i><span>Kocaeli Üniversitesi Teknoloji Fakültesi</span></li>
+          <li><i class='bx bx-phone-call'></i><span>1234567890</span></li>
+          <li><i class='bx bx-envelope'></i><span>info@3dtys.com.tr</span></li>
+          <li><i class='bx bx-time-five'></i><span>Pzt–Cmt: 09.00–19.00</span></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="kt-footer-hr" />
+    <div class="kt-footer-bottom">
+      <span>© <span class="kt-year">2026</span> 3DTYS Teknoloji A.Ş. — Tüm hakları saklıdır.</span>
+      <span class="kt-designer">Tasarım: Arda Başar Güngör — 241307064 (TBL303 Web Tasarımı Dersi Projesi)</span>
+      <span class="kt-template-credit">
+        Şablon: <a href="https://themeselection.com/item/sneat-dashboard-free-bootstrap/" target="_blank" rel="noopener">Sneat — ThemeSelection</a>
+      </span>
+    </div>
+  </div>
+</footer>
+    <script src="assets/vendor/libs/popper/popper.js"></script>
+    <script src="assets/vendor/js/bootstrap.js"></script>
+    <script src="assets/js/katman.js"></script>
+  </body>
+</html>

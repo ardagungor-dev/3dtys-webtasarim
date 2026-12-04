@@ -1,0 +1,352 @@
+<!doctype html>
+
+<html
+  lang="tr"
+  class="light-style layout-menu-fixed layout-compact"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duyuru Yönetimi | 3DTYS Yönetim</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/katman/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+    <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+    <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="../assets/css/katman.css" />
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+    <script src="../assets/js/config.js"></script>
+  </head>
+
+  <body>
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <div class="app-brand demo">
+            <a href="index.html" class="app-brand-link">
+              <span class="app-brand-logo demo kt-brand-mark"><svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg></span>
+              <span class="app-brand-text demo menu-text fw-bold ms-2">3DTYS Panel</span>
+            </a>
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto">
+              <i class="bx bx-chevron-left d-block d-xl-none align-middle"></i>
+            </a>
+          </div>
+          <div class="menu-divider mt-0"></div>
+          <div class="menu-inner-shadow"></div>
+          <ul class="menu-inner py-1">
+          <li class="menu-item">
+            <a href="index.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-home-smile"></i>
+              <div class="text-truncate" data-i18n="Gösterge Paneli">Gösterge Paneli</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="urunler.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-package"></i>
+              <div class="text-truncate" data-i18n="Ürün Yönetimi">Ürün Yönetimi</div>
+              
+            </a>
+          </li>
+          <li class="menu-item active open">
+            <a href="duyurular.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-megaphone"></i>
+              <div class="text-truncate" data-i18n="Duyuru Yönetimi">Duyuru Yönetimi</div>
+              <span class="badge rounded-pill bg-danger ms-auto">3</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="mesajlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-envelope"></i>
+              <div class="text-truncate" data-i18n="Mesaj Kutusu">Mesaj Kutusu</div>
+              <span class="badge rounded-pill bg-danger ms-auto">6</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="ayarlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-cog"></i>
+              <div class="text-truncate" data-i18n="Site Ayarları">Site Ayarları</div>
+              
+            </a>
+          </li>
+            <li class="menu-header mt-3"><span class="menu-header-text">Site</span></li>
+            <li class="menu-item">
+              <a href="../index.html" class="menu-link" target="_blank">
+                <i class="menu-icon tf-icons bx bx-monitor"></i>
+                <div class="text-truncate">Siteyi Görüntüle</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="giris.html" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-log-out"></i>
+                <div class="text-truncate">Çıkış</div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Layout page -->
+        <div class="layout-page">
+        <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme" id="layout-navbar">
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)" aria-label="Menüyü aç/kapat">
+              <i class="bx bx-menu bx-sm"></i>
+            </a>
+          </div>
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <div class="navbar-nav align-items-center">
+              <div class="nav-item d-flex align-items-center">
+                <i class="bx bx-search fs-4 lh-0"></i>
+                <input type="text" class="form-control border-0 shadow-none ps-1 ps-sm-2" placeholder="Panelde ara..."
+                       aria-label="Panelde ara..." />
+              </div>
+            </div>
+            <ul class="navbar-nav flex-row align-items-center ms-auto">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle hide-arrow p-0" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="position-relative d-inline-block">
+                    <i class="bx bx-bell bx-md"></i>
+                    <span class="badge rounded-pill badge-notifications badge-notifications-dot bg-danger"></span>
+                  </span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><h6 class="dropdown-header">Bildirimler</h6></li>
+                  <li><a class="dropdown-item" href="mesajlar.html">6 yeni müşteri mesajı</a></li>
+                  <li><a class="dropdown-item" href="urunler.html">3 üründe stok kritik</a></li>
+                  <li><a class="dropdown-item" href="duyurular.html">1 duyuru taslakta bekliyor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown ms-3">
+                <a class="nav-link dropdown-toggle hide-arrow p-0 d-flex align-items-center gap-2" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="avatar avatar-sm bg-label-primary"><span class="avatar-initial rounded-circle bg-label-primary">YÖ</span></span>
+                  <span class="d-none d-xl-inline">Yönetici</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-user me-2"></i>Profilim</a></li>
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-cog me-2"></i>Ayarlar</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="giris.html"><i class="bx bx-log-out me-2"></i>Çıkış</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+          <!-- Content wrapper -->
+          <div class="content-wrapper">
+            <!-- Content -->
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                  <h4 class="py-3 mb-1"><span class="text-muted fw-light">Yönetim /</span> Duyuru Yönetimi</h4>
+                  <p class="text-muted mb-0">Ana sayfadaki duyuru alanını buradan yönetirsiniz: başlık ve içerik.</p>
+                </div>
+                <div class="d-flex gap-2"><span class="badge rounded-pill bg-label-success">7 duyuru yayında</span></div>
+              </div>
+              <div class="row g-4">                <div class="col-lg-8">
+                  <div class="card">
+                    <div class="card-header"><h5 class="mb-0">Yayındaki Duyurular (7)</h5></div>
+                    <div class="table-responsive">
+                      <table class="table table-hover mb-0">
+                        <thead>
+                          <tr><th>Tarih</th><th>Duyuru</th><th>Tür</th><th>Yayında</th><th>İşlem</th></tr>
+                        </thead>
+                        <tbody class="table-border-bottom-0">
+                    <tr data-baslik="K40 Pro Lansmanı: %15 İndirim + Hediye Filament" data-ozet="Amiral gemimiz K40 Pro'nun lansmanına özel aralık ayı boyunca %15 indirim ve 2 spool hediye PLA+.">
+                      <td class="text-nowrap">1 Aralık 2026</td>
+                      <td>
+                        <div class="fw-semibold">K40 Pro Lansmanı: %15 İndirim + Hediye Filament</div>
+                        <small class="text-muted">Amiral gemimiz K40 Pro'nun lansmanına özel aralık ayı boyunc...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-danger text-capitalize">kampanya</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="K40 Pro Lansmanı: %15 İndirim + Hediye Filament yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="PETG Ailesine 6 Yeni Renk Eklendi" data-ozet="Adaçayı, hardal, petrol mavisi başta olmak üzere 6 yeni PETG rengi stoklarda.">
+                      <td class="text-nowrap">24 Kasım 2026</td>
+                      <td>
+                        <div class="fw-semibold">PETG Ailesine 6 Yeni Renk Eklendi</div>
+                        <small class="text-muted">Adaçayı, hardal, petrol mavisi başta olmak üzere 6 yeni PETG...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-primary text-capitalize">ürün</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="PETG Ailesine 6 Yeni Renk Eklendi yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı" data-ozet="11 Aralık Cumartesi günü 12 istasyonlu atölyemizde başlangıç seviyesi eğitim; kontenjan 16 kişi.">
+                      <td class="text-nowrap">15 Kasım 2026</td>
+                      <td>
+                        <div class="fw-semibold">Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı</div>
+                        <small class="text-muted">11 Aralık Cumartesi günü 12 istasyonlu atölyemizde başlangıç...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-info text-capitalize">etkinlik</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Aralık 3D Baskı Atölyesi: Kayıtlar Açıldı yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="Yazıcı Bakım Hizmetinde %20 Kış Kampanyası" data-ozet="Tüm marka yazıcılarda periyodik bakım hizmeti aralık–şubat arasında %20 indirimli.">
+                      <td class="text-nowrap">2 Kasım 2026</td>
+                      <td>
+                        <div class="fw-semibold">Yazıcı Bakım Hizmetinde %20 Kış Kampanyası</div>
+                        <small class="text-muted">Tüm marka yazıcılarda periyodik bakım hizmeti aralık–şubat a...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-warning text-capitalize">servis</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Yazıcı Bakım Hizmetinde %20 Kış Kampanyası yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo" data-ozet="Türkiye'nin her yerine 1.500 ₺ ve üzeri filament ve aksesuar siparişlerinde kargo bedava.">
+                      <td class="text-nowrap">20 Ekim 2026</td>
+                      <td>
+                        <div class="fw-semibold">1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo</div>
+                        <small class="text-muted">Türkiye'nin her yerine 1.500 ₺ ve üzeri filament ve aksesuar...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-success text-capitalize">duyuru</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="1.500 ₺ Üzeri Siparişlerde Ücretsiz Kargo yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="Üniversite Öğrencilerine %10 Edu İndirimi" data-ozet="Öğrenci belgesi ile tüm filament ve aksesuar alımlarında %10 indirim.">
+                      <td class="text-nowrap">5 Ekim 2026</td>
+                      <td>
+                        <div class="fw-semibold">Üniversite Öğrencilerine %10 Edu İndirimi</div>
+                        <small class="text-muted">Öğrenci belgesi ile tüm filament ve aksesuar alımlarında %10...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-danger text-capitalize">kampanya</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="Üniversite Öğrencilerine %10 Edu İndirimi yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                    <tr data-baslik="3DTYS 2027 Bayi Toplantısı Gerçekleştirildi" data-ozet="37 bayimizin katıldığı yıllık toplantıda 2027 ürün yol haritası paylaşıldı.">
+                      <td class="text-nowrap">18 Eylül 2026</td>
+                      <td>
+                        <div class="fw-semibold">3DTYS 2027 Bayi Toplantısı Gerçekleştirildi</div>
+                        <small class="text-muted">37 bayimizin katıldığı yıllık toplantıda 2027 ürün yol harit...</small>
+                      </td>
+                      <td><span class="badge rounded-pill bg-label-secondary text-capitalize">kurumsal</span></td>
+                      <td>
+                        <div class="form-check form-switch">
+                          <input class="form-check-input" type="checkbox" role="switch" checked aria-label="3DTYS 2027 Bayi Toplantısı Gerçekleştirildi yayında" />
+                        </div>
+                      </td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-outline-primary me-1" data-islem="duzenle" data-hedef="duyuru" aria-label="Duzenle"><i class='bx bx-edit-alt'></i></button>
+                        <button type="button" class="btn btn-sm btn-outline-danger" data-islem="sil" aria-label="Sil"><i class='bx bx-trash'></i></button>
+                      </td>
+                    </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="card">
+                    <div class="card-header"><h5 class="mb-0"><i class='bx bxs-megaphone me-1'></i>Yeni Duyuru Ekle</h5></div>
+                    <div class="card-body">
+                      <form class="kt-admin-form" data-form-adi="Duyuru" novalidate>
+                        <div class="mb-3">
+                          <label for="dBaslik" class="form-label">Başlık <span class="text-danger">*</span></label>
+                          <input type="text" class="form-control" id="dBaslik" required placeholder="Duyuru başlığı" />
+                        </div>
+                        <div class="row g-3 mb-3">
+                          <div class="col-7">
+                            <label for="dTip" class="form-label">Tür</label>
+                            <select id="dTip" class="form-select">
+                              <option>kampanya</option><option>ürün</option><option>etkinlik</option>
+                              <option>servis</option><option>duyuru</option><option>kurumsal</option>
+                            </select>
+                          </div>
+                          <div class="col-5">
+                            <label for="dTarih" class="form-label">Tarih</label>
+                            <input type="date" class="form-control" id="dTarih" value="2026-12-04" />
+                          </div>
+                        </div>
+                        <div class="mb-3">
+                          <label for="dOzet" class="form-label">Kısa Özet</label>
+                          <input type="text" class="form-control" id="dOzet" placeholder="Kartlarda görünecek özet metin" />
+                        </div>
+                        <div class="mb-3">
+                          <label for="dIcerik" class="form-label">Duyuru İçeriği <span class="text-danger">*</span></label>
+                          <textarea class="form-control" id="dIcerik" rows="4" required placeholder="Modal penceresinde görünecek tam metin..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100"><i class='bx bx-send me-1'></i>Duyuruyu Yayınla</button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- / Content -->
+            <footer class="content-footer footer bg-footer-theme">
+              <div class="container-xxl footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
+                <div class="mb-2 mb-md-0">
+                  © <span class="kt-year">2026</span> 3DTYS — Yönetim Paneli (TBL303 projesi), made with ❤️ by
+                  <a href="https://themeselection.com" target="_blank" class="footer-link">ThemeSelection</a>
+                </div>
+                <div class="d-none d-lg-inline-block">
+                  <a href="../index.html" class="footer-link me-4" target="_blank">Siteyi Görüntüle</a>
+                  <a href="https://themeselection.com/license/" class="footer-link" target="_blank">License</a>
+                </div>
+              </div>
+            </footer>
+            <div class="content-backdrop fade"></div>
+          </div>
+          <!-- Content wrapper -->
+        </div>
+        <!-- / Layout page -->
+      </div>
+
+      <!-- Overlay -->
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+    <!-- / Layout wrapper -->
+    <script src="../assets/vendor/libs/popper/popper.js"></script>
+    <script src="../assets/vendor/js/bootstrap.js"></script>
+    <script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="../assets/vendor/js/menu.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/katman-admin.js"></script>
+  </body>
+</html>

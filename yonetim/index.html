@@ -1,0 +1,315 @@
+<!doctype html>
+
+<html
+  lang="tr"
+  class="light-style layout-menu-fixed layout-compact"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gösterge Paneli | 3DTYS Yönetim</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/katman/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+    <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+    <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="../assets/css/katman.css" />
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+    <script src="../assets/js/config.js"></script>
+  </head>
+
+  <body>
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <div class="app-brand demo">
+            <a href="index.html" class="app-brand-link">
+              <span class="app-brand-logo demo kt-brand-mark"><svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg></span>
+              <span class="app-brand-text demo menu-text fw-bold ms-2">3DTYS Panel</span>
+            </a>
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto">
+              <i class="bx bx-chevron-left d-block d-xl-none align-middle"></i>
+            </a>
+          </div>
+          <div class="menu-divider mt-0"></div>
+          <div class="menu-inner-shadow"></div>
+          <ul class="menu-inner py-1">
+          <li class="menu-item active open">
+            <a href="index.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-home-smile"></i>
+              <div class="text-truncate" data-i18n="Gösterge Paneli">Gösterge Paneli</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="urunler.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-package"></i>
+              <div class="text-truncate" data-i18n="Ürün Yönetimi">Ürün Yönetimi</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="duyurular.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-megaphone"></i>
+              <div class="text-truncate" data-i18n="Duyuru Yönetimi">Duyuru Yönetimi</div>
+              <span class="badge rounded-pill bg-danger ms-auto">3</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="mesajlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-envelope"></i>
+              <div class="text-truncate" data-i18n="Mesaj Kutusu">Mesaj Kutusu</div>
+              <span class="badge rounded-pill bg-danger ms-auto">6</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="ayarlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-cog"></i>
+              <div class="text-truncate" data-i18n="Site Ayarları">Site Ayarları</div>
+              
+            </a>
+          </li>
+            <li class="menu-header mt-3"><span class="menu-header-text">Site</span></li>
+            <li class="menu-item">
+              <a href="../index.html" class="menu-link" target="_blank">
+                <i class="menu-icon tf-icons bx bx-monitor"></i>
+                <div class="text-truncate">Siteyi Görüntüle</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="giris.html" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-log-out"></i>
+                <div class="text-truncate">Çıkış</div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Layout page -->
+        <div class="layout-page">
+        <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme" id="layout-navbar">
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)" aria-label="Menüyü aç/kapat">
+              <i class="bx bx-menu bx-sm"></i>
+            </a>
+          </div>
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <div class="navbar-nav align-items-center">
+              <div class="nav-item d-flex align-items-center">
+                <i class="bx bx-search fs-4 lh-0"></i>
+                <input type="text" class="form-control border-0 shadow-none ps-1 ps-sm-2" placeholder="Panelde ara..."
+                       aria-label="Panelde ara..." />
+              </div>
+            </div>
+            <ul class="navbar-nav flex-row align-items-center ms-auto">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle hide-arrow p-0" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="position-relative d-inline-block">
+                    <i class="bx bx-bell bx-md"></i>
+                    <span class="badge rounded-pill badge-notifications badge-notifications-dot bg-danger"></span>
+                  </span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><h6 class="dropdown-header">Bildirimler</h6></li>
+                  <li><a class="dropdown-item" href="mesajlar.html">6 yeni müşteri mesajı</a></li>
+                  <li><a class="dropdown-item" href="urunler.html">3 üründe stok kritik</a></li>
+                  <li><a class="dropdown-item" href="duyurular.html">1 duyuru taslakta bekliyor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown ms-3">
+                <a class="nav-link dropdown-toggle hide-arrow p-0 d-flex align-items-center gap-2" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="avatar avatar-sm bg-label-primary"><span class="avatar-initial rounded-circle bg-label-primary">YÖ</span></span>
+                  <span class="d-none d-xl-inline">Yönetici</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-user me-2"></i>Profilim</a></li>
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-cog me-2"></i>Ayarlar</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="giris.html"><i class="bx bx-log-out me-2"></i>Çıkış</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+          <!-- Content wrapper -->
+          <div class="content-wrapper">
+            <!-- Content -->
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                  <h4 class="py-3 mb-1"><span class="text-muted fw-light">Yönetim /</span> Gösterge Paneli</h4>
+                  <p class="text-muted mb-0">Mağazanızın bugünkü özeti.</p>
+                </div>
+                <div class="d-flex gap-2"><span class="badge rounded-pill bg-label-primary">Aralık 2026</span></div>
+              </div>
+              <div class="row g-4 mb-4">                <div class="col-sm-6 col-xl-3">
+                  <div class="card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center mb-2">
+                        <div class="avatar avatar-sm me-3">
+                          <span class="avatar-initial rounded-circle bg-label-primary"><i class='bx bx-cart'></i></span>
+                        </div>
+                        <h6 class="mb-0">Bugünkü Sipariş</h6>
+                      </div>
+                      <h4 class="mb-1">14</h4>
+                      <small class="text-success"><i class='bx bx-up-arrow-alt'></i> %18.2 geçen haftaya göre</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-xl-3">
+                  <div class="card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center mb-2">
+                        <div class="avatar avatar-sm me-3">
+                          <span class="avatar-initial rounded-circle bg-label-success"><i class='bx bx-dollar-circle'></i></span>
+                        </div>
+                        <h6 class="mb-0">Aylık Ciro</h6>
+                      </div>
+                      <h4 class="mb-1">186.400 ₺</h4>
+                      <small class="text-success"><i class='bx bx-up-arrow-alt'></i> +%12.4 geçen aya göre</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-xl-3">
+                  <div class="card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center mb-2">
+                        <div class="avatar avatar-sm me-3">
+                          <span class="avatar-initial rounded-circle bg-label-warning"><i class='bx bx-envelope'></i></span>
+                        </div>
+                        <h6 class="mb-0">Bekleyen Mesaj</h6>
+                      </div>
+                      <h4 class="mb-1">6</h4>
+                      <small class="text-muted"><i class='bx bx-up-arrow-alt'></i> 3 tanesi bugün geldi</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-xl-3">
+                  <div class="card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center mb-2">
+                        <div class="avatar avatar-sm me-3">
+                          <span class="avatar-initial rounded-circle bg-label-danger"><i class='bx bx-error'></i></span>
+                        </div>
+                        <h6 class="mb-0">Kritik Stok</h6>
+                      </div>
+                      <h4 class="mb-1">3</h4>
+                      <small class="text-danger"><i class='bx bx-up-arrow-alt'></i> TPU ve nozul seti azaldı</small>
+                    </div>
+                  </div>
+                </div></div>
+              <div class="row g-4 mb-4">
+                <div class="col-lg-8">
+                  <div class="card h-100">
+                    <div class="card-header"><h5 class="mb-0">Son 30 Günün Cirosu (₺)</h5></div>
+                    <div class="card-body"><div id="ktAdminCiro" class="kt-chart"></div></div>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="card h-100">
+                    <div class="card-header"><h5 class="mb-0">Kategori Dağılımı</h5></div>
+                    <div class="card-body"><div id="ktAdminKategori" class="kt-chart"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="row g-4">                <div class="col-lg-8">
+                  <div class="card h-100">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                      <h5 class="mb-0">Son Siparişler</h5>
+                    </div>
+                    <div class="table-responsive">
+                      <table class="table table-hover mb-0">
+                        <thead>
+                          <tr>
+                            <th>Sipariş</th><th>Müşteri</th><th>Ürün</th><th>Tutar</th><th>Durum</th>
+                          </tr>
+                        </thead>
+                        <tbody class="table-border-bottom-0">
+                    <tr>
+                      <td><span class="fw-semibold">#3291</span></td>
+                      <td>Elif Kaya</td>
+                      <td>K40 Pro</td>
+                      <td>18.499 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">Başarılı</span></td>
+                    </tr>                    <tr>
+                      <td><span class="fw-semibold">#3290</span></td>
+                      <td>Murat Demir</td>
+                      <td>PETG 4'lü Set</td>
+                      <td>1.890 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-warning">Beklemede</span></td>
+                    </tr>                    <tr>
+                      <td><span class="fw-semibold">#3289</span></td>
+                      <td>Zeynep Arslan</td>
+                      <td>K20 Mini + PLA+</td>
+                      <td>12.494 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">Başarılı</span></td>
+                    </tr>                    <tr>
+                      <td><span class="fw-semibold">#3288</span></td>
+                      <td>Ahmet Şen</td>
+                      <td>Atölye Kaydı</td>
+                      <td>750 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-success">Başarılı</span></td>
+                    </tr>                    <tr>
+                      <td><span class="fw-semibold">#3287</span></td>
+                      <td>Burak Çelik</td>
+                      <td>Nozul Seti ×4</td>
+                      <td>1.716 ₺</td>
+                      <td><span class="badge rounded-pill bg-label-danger">İptal</span></td>
+                    </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="card h-100">
+                    <div class="card-header"><h5 class="mb-0">Hızlı İşlemler</h5></div>
+                    <div class="card-body d-grid gap-2">
+                      <a href="urunler.html" class="btn btn-primary"><i class='bx bx-package me-1'></i>Yeni Ürün Ekle</a>
+                      <a href="duyurular.html" class="btn btn-outline-primary"><i class='bx bxs-megaphone me-1'></i>Yeni Duyuru Yayınla</a>
+                      <a href="mesajlar.html" class="btn btn-outline-primary"><i class='bx bx-envelope me-1'></i>Mesajları Aç</a>
+                      <a href="ayarlar.html" class="btn btn-outline-primary"><i class='bx bx-cog me-1'></i>Site Ayarları</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- / Content -->
+            <footer class="content-footer footer bg-footer-theme">
+              <div class="container-xxl footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
+                <div class="mb-2 mb-md-0">
+                  © <span class="kt-year">2026</span> 3DTYS — Yönetim Paneli (TBL303 projesi), made with ❤️ by
+                  <a href="https://themeselection.com" target="_blank" class="footer-link">ThemeSelection</a>
+                </div>
+                <div class="d-none d-lg-inline-block">
+                  <a href="../index.html" class="footer-link me-4" target="_blank">Siteyi Görüntüle</a>
+                  <a href="https://themeselection.com/license/" class="footer-link" target="_blank">License</a>
+                </div>
+              </div>
+            </footer>
+            <div class="content-backdrop fade"></div>
+          </div>
+          <!-- Content wrapper -->
+        </div>
+        <!-- / Layout page -->
+      </div>
+
+      <!-- Overlay -->
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+    <!-- / Layout wrapper -->
+    <script src="../assets/vendor/libs/popper/popper.js"></script>
+    <script src="../assets/vendor/js/bootstrap.js"></script>
+    <script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="../assets/vendor/js/menu.js"></script>
+    <script src="../assets/vendor/libs/apex-charts/apexcharts.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/katman-admin.js"></script>
+  </body>
+</html>

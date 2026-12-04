@@ -1,0 +1,969 @@
+
+
+:root {
+  --kt-ink: #17181c;        /* en koyu: zeminler, başlıklar */
+  --kt-charcoal: #1e1f24;   /* butonlar, kart ikonları */
+  --kt-accent: #f2b90d;     /* amber — Porima sarısı */
+  --kt-accent-light: #ffd34d;
+  --kt-muted: #63666e;
+  --kt-border: #e6e7ea;
+  --kt-bg-alt: #f6f6f7;
+}
+
+/* Marka fontu: başlıklarda Space Grotesk, gövdede Public Sans (şablonun fontu) */
+h1, h2, h3, .kt-brand-text, .kt-ph-baslik, .kt-section-baslik,
+.kt-slide-baslik, .kt-urun-ad, .navbar-brand span {
+  font-family: "Space Grotesk", "Public Sans", -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  font-family: "Public Sans", -apple-system, "Segoe UI", sans-serif;
+  color: #3a3d45;
+  background-color: #fff;
+}
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--kt-charcoal);
+  --bs-btn-border-color: var(--kt-charcoal);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #33353c;
+  --bs-btn-hover-border-color: #33353c;
+  --bs-btn-focus-shadow-rgb: 242, 185, 13;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kt-ink);
+  --bs-btn-active-border-color: var(--kt-ink);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--kt-charcoal);
+  --bs-btn-disabled-border-color: var(--kt-charcoal);
+}
+.btn-outline-primary {
+  --bs-btn-color: var(--kt-charcoal);
+  --bs-btn-border-color: var(--kt-charcoal);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--kt-charcoal);
+  --bs-btn-hover-border-color: var(--kt-charcoal);
+  --bs-btn-focus-shadow-rgb: 242, 185, 13;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--kt-charcoal);
+  --bs-btn-active-border-color: var(--kt-charcoal);
+  --bs-btn-disabled-color: var(--kt-charcoal);
+  --bs-btn-disabled-border-color: var(--kt-charcoal);
+}
+.badge.bg-primary {
+  background-color: var(--kt-charcoal) !important;
+}
+.dropdown-item.active, .dropdown-item:active {
+  background-color: var(--kt-charcoal);
+}
+
+/* --------------------------------------------------------------------------
+   Erişilebilirlik: skip-link + odak stilleri
+   -------------------------------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  top: -48px;
+  left: 12px;
+  z-index: 2000;
+  padding: 10px 18px;
+  background: var(--kt-accent);
+  color: var(--kt-ink);
+  font-weight: 700;
+  border-radius: 0 0 10px 10px;
+  transition: top 0.2s ease;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 0;
+  color: var(--kt-ink);
+}
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(242, 185, 13, 0.55);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Navbar
+   -------------------------------------------------------------------------- */
+.kt-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 14px rgba(23, 24, 28, 0.06);
+  padding: 0.6rem 0;
+  transition: box-shadow 0.25s ease;
+}
+.kt-nav.kt-nav-scrolled {
+  box-shadow: 0 6px 22px rgba(23, 24, 28, 0.12);
+}
+.kt-logo {
+  color: var(--kt-ink);
+}
+.kt-brand-text {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--kt-ink);
+}
+.kt-brand-text::after {
+  content: ".";
+  color: var(--kt-accent);
+}
+.kt-nav .nav-link {
+  font-weight: 500;
+  color: #3f424a;
+  padding: 0.55rem 0.9rem;
+  position: relative;
+}
+.kt-nav .nav-link:hover {
+  color: var(--kt-ink);
+}
+.kt-nav .nav-link.active {
+  color: var(--kt-ink);
+  font-weight: 700;
+}
+.kt-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.15rem;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--kt-accent);
+}
+.dropdown-menu {
+  border: 1px solid var(--kt-border);
+  box-shadow: 0 10px 34px rgba(23, 24, 28, 0.12);
+  border-radius: 12px;
+  padding: 0.4rem;
+}
+.dropdown-item {
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+}
+.kt-btn-ghost {
+  border: 1.5px solid var(--kt-charcoal);
+  color: var(--kt-charcoal);
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 0.45rem 1rem;
+  transition: all 0.2s ease;
+}
+.kt-btn-ghost:hover {
+  background: var(--kt-charcoal);
+  color: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   Ana slider
+   -------------------------------------------------------------------------- */
+.kt-hero {
+  background: var(--kt-ink);
+  position: relative;
+  overflow: hidden;
+}
+.kt-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1.5px, transparent 1.5px);
+  background-size: 34px 34px;
+  opacity: 0.6;
+}
+.kt-slide {
+  padding: 72px 0 96px;
+  position: relative;
+}
+.kt-slide-caption {
+  color: #fff;
+  animation: slideUp 0.9s ease both;
+}
+.kt-slide-baslik {
+  font-size: clamp(1.8rem, 3.4vw, 3rem);
+  font-weight: 700;
+  margin: 0.75rem 0;
+}
+.kt-slide-metin {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 1.06rem;
+  max-width: 34rem;
+}
+.kt-slide-fiyat {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--kt-accent-light);
+}
+.kt-slide-fiyat-eski {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: line-through;
+  margin-left: 0.75rem;
+}
+.kt-slide-indirim {
+  background: var(--kt-accent);
+  color: var(--kt-ink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-left: 0.75rem;
+}
+.kt-slide-btn {
+  border-radius: 12px;
+  font-weight: 600;
+}
+.kt-slide-img {
+  height: 380px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.5));
+  transition: transform 0.4s ease;
+}
+.kt-slide-img:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+.kt-hero .carousel-indicators [data-bs-target] {
+  width: 34px;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  border: 0;
+}
+.kt-hero .carousel-indicators .active {
+  background: var(--kt-accent);
+}
+.kt-hero .carousel-control-prev-icon,
+.kt-hero .carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 18px;
+  background-size: 55%;
+}
+
+/* --------------------------------------------------------------------------
+   Bölümler ve başlıklar
+   -------------------------------------------------------------------------- */
+.kt-section {
+  padding: 72px 0;
+}
+.kt-section-alt-bg {
+  background: var(--kt-bg-alt);
+}
+.kt-section-head {
+  max-width: 640px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+.kt-section-etiket {
+  color: var(--kt-accent);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+.kt-section-baslik {
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  font-weight: 700;
+  color: var(--kt-ink);
+  margin: 0.4rem 0;
+}
+.kt-section-alt {
+  color: var(--kt-muted);
+}
+.kt-bolum-baslik {
+  color: var(--kt-ink);
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.kt-govde-metin {
+  color: #4a4d55;
+  line-height: 1.75;
+}
+
+/* --------------------------------------------------------------------------
+   Sayfa üstü bandı + breadcrumb
+   -------------------------------------------------------------------------- */
+.kt-page-header {
+  background: var(--kt-ink);
+  color: #fff;
+  padding: 56px 0 48px;
+  position: relative;
+  overflow: hidden;
+}
+.kt-page-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1.5px, transparent 1.5px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+}
+.kt-page-header .container {
+  position: relative;
+  z-index: 1;
+}
+.kt-ph-baslik {
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 700;
+  margin: 0;
+}
+.kt-ph-desc {
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 42rem;
+}
+.kt-breadcrumb {
+  margin-bottom: 0.75rem;
+}
+.kt-breadcrumb .breadcrumb-item a {
+  color: #3f424a;
+  text-decoration: none;
+}
+.kt-breadcrumb .breadcrumb-item a:hover {
+  color: var(--kt-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--kt-accent);
+  text-underline-offset: 3px;
+}
+.kt-breadcrumb .breadcrumb-item.active {
+  color: var(--kt-ink);
+  font-weight: 600;
+}
+.kt-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  color: #9a9da6;
+}
+/* Koyu sayfa basligi bandi icinde beyaz varyant */
+.kt-page-header .kt-breadcrumb {
+  --bs-breadcrumb-divider-color: rgba(255, 255, 255, 0.55);
+}
+.kt-page-header .kt-breadcrumb .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.8);
+}
+.kt-page-header .kt-breadcrumb .breadcrumb-item a:hover {
+  color: var(--kt-accent);
+  text-decoration: none;
+}
+.kt-page-header .kt-breadcrumb .breadcrumb-item.active {
+  color: #fff;
+}
+.kt-page-header .kt-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* --------------------------------------------------------------------------
+   Kartlar: kategori, ürün, duyuru
+   -------------------------------------------------------------------------- */
+.kt-kat-card {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.kt-kat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(23, 24, 28, 0.1);
+  border-color: var(--kt-ink);
+  color: inherit;
+}
+.kt-kat-ikon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--kt-charcoal);
+  color: var(--kt-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+.kt-kat-link {
+  color: var(--kt-ink);
+  font-weight: 700;
+}
+.kt-kat-card:hover .kt-kat-link {
+  color: var(--kt-accent);
+}
+.kt-urun-card {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.kt-urun-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(23, 24, 28, 0.12);
+  border-color: var(--kt-ink);
+}
+.kt-urun-img-wrap {
+  display: block;
+  padding: 14px 14px 0;
+  position: relative;
+}
+.kt-urun-img {
+  border-radius: 12px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.kt-urun-card:hover .kt-urun-img {
+  transform: scale(1.03);
+}
+.kt-urun-badge {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+}
+.kt-urun-kat {
+  letter-spacing: 1px;
+  font-size: 0.7rem;
+}
+.kt-urun-baslik {
+  color: var(--kt-ink);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+.kt-urun-baslik:hover {
+  color: var(--kt-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--kt-accent);
+  text-underline-offset: 4px;
+}
+.kt-fiyat {
+  font-weight: 700;
+  color: var(--kt-ink);
+  font-size: 1.15rem;
+}
+.kt-indirim {
+  display: inline-block;
+  background: var(--kt-accent);
+  color: var(--kt-ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  margin-bottom: 0.25rem;
+}
+.kt-duyuru-card {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  cursor: pointer;
+}
+.kt-duyuru-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(23, 24, 28, 0.1);
+  border-color: var(--kt-ink);
+}
+.kt-ek-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--kt-bg-alt);
+  border: 1px solid var(--kt-border);
+  color: #3f424a;
+  border-radius: 999px;
+  padding: 0.28rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.kt-ek-ext {
+  background: var(--kt-charcoal);
+  color: var(--kt-accent);
+  font-size: 0.66rem;
+  border-radius: 6px;
+  padding: 0.1rem 0.4rem;
+  letter-spacing: 0.5px;
+}
+
+/* --------------------------------------------------------------------------
+   İstatistik şeridi + sayaçlar
+   -------------------------------------------------------------------------- */
+.kt-stats-strip {
+  background: var(--kt-ink);
+  color: #fff;
+  padding: 56px 0;
+}
+.kt-saya {
+  text-align: center;
+}
+.kt-saya-sayi {
+  display: block;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  font-weight: 700;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--kt-accent-light);
+}
+.kt-saya-etiket {
+  color: rgba(255, 255, 255, 0.8);
+}
+.kt-stats-link {
+  color: var(--kt-accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --------------------------------------------------------------------------
+   Değerler / özet çipleri / zaman çizelgesi
+   -------------------------------------------------------------------------- */
+.kt-deger {
+  text-align: center;
+  padding: 1.4rem 1rem;
+}
+.kt-deger-ikon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 1rem;
+  border-radius: 18px;
+  background: var(--kt-charcoal);
+  color: var(--kt-accent);
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kt-ozet-chip {
+  background: #fff;
+  border: 1px solid var(--kt-border);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-weight: 600;
+  color: #3f424a;
+  box-shadow: 0 2px 10px rgba(23, 24, 28, 0.05);
+}
+.kt-timeline {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto;
+  padding-left: 2rem;
+}
+.kt-timeline::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 3px;
+  background: var(--kt-charcoal);
+}
+.kt-timeline-item {
+  position: relative;
+  padding: 0.55rem 0 0.55rem 1rem;
+}
+.kt-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2rem;
+  top: 1.1rem;
+  width: 13px;
+  height: 13px;
+  margin-left: -5px;
+  border-radius: 999px;
+  background: #fff;
+  border: 3px solid var(--kt-accent);
+}
+.kt-timeline-yil {
+  font-weight: 700;
+  color: var(--kt-ink);
+  font-family: "Space Grotesk", sans-serif;
+}
+.kt-timeline-metin {
+  color: #4a4d55;
+}
+
+/* --------------------------------------------------------------------------
+   Misyon-Vizyon kartları
+   -------------------------------------------------------------------------- */
+.kt-mv-card {
+  border: 0;
+  border-radius: 18px;
+  color: #fff;
+  overflow: hidden;
+  position: relative;
+}
+.kt-mv-misyon {
+  background: var(--kt-ink);
+}
+.kt-mv-vizyon {
+  background: #2b2d33;
+}
+.kt-mv-ikon {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: var(--kt-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Ürün detay sayfası
+   -------------------------------------------------------------------------- */
+.kt-galeri {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  overflow: hidden;
+}
+.kt-galeri-ana {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.kt-thumb {
+  border: 2px solid var(--kt-border);
+  border-radius: 12px;
+  padding: 0;
+  width: 96px;
+  height: 74px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.kt-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.kt-thumb.active, .kt-thumb:hover {
+  border-color: var(--kt-ink);
+  transform: translateY(-2px);
+}
+.kt-urun-ad {
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 700;
+  color: var(--kt-ink);
+}
+.kt-fiyat-buyuk {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--kt-ink);
+}
+.kt-fiyat-eski {
+  color: #9a9da6;
+  text-decoration: line-through;
+  font-size: 1.1rem;
+}
+.kt-hizli-ozet {
+  border: 0;
+}
+.kt-hizli-ozet .list-group-item {
+  border-bottom: 1px dashed var(--kt-border);
+}
+.kt-guven-mini {
+  color: #4a4d55;
+  font-size: 0.9rem;
+}
+.kt-guven-mini i {
+  color: var(--kt-accent);
+  margin-right: 0.3rem;
+}
+.kt-ozellik-tablo th {
+  width: 42%;
+}
+
+/* --------------------------------------------------------------------------
+   Birimler
+   -------------------------------------------------------------------------- */
+.kt-birim-card {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.kt-birim-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(23, 24, 28, 0.1);
+  border-color: var(--kt-ink);
+}
+.kt-birim-sayi {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--kt-ink);
+}
+.kt-birim-sayi-alt {
+  font-size: 0.78rem;
+  color: var(--kt-muted);
+}
+.kt-birim-ozet {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+}
+
+/* --------------------------------------------------------------------------
+   istatistik sayfası
+   -------------------------------------------------------------------------- */
+.kt-kpi {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+}
+.kt-kpi-ikon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--kt-charcoal);
+  color: var(--kt-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+.kt-kpi-sayi {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--kt-ink);
+  font-family: "Space Grotesk", sans-serif;
+}
+.kt-chart {
+  min-height: 320px;
+}
+
+/* --------------------------------------------------------------------------
+   İletişim
+   -------------------------------------------------------------------------- */
+.kt-form-card, .kt-iletisim-card {
+  border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius, 14px);
+  background: #fff;
+}
+.kt-iletisim-ikon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--kt-charcoal);
+  color: var(--kt-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+}
+.kt-form .form-control, .kt-admin-form .form-control, .kt-admin-form .form-select {
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  border-color: var(--kt-border);
+}
+.kt-form .form-control:focus, .kt-admin-form .form-control:focus {
+  border-color: var(--kt-charcoal);
+  box-shadow: 0 0 0 0.2rem rgba(242, 185, 13, 0.2);
+}
+.kt-harita {
+  width: 100%;
+  height: 420px;
+  border: 0;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.kt-footer {
+  background: #141519;
+  color: #a6a9b3;
+  padding: 64px 0 0;
+}
+.kt-footer-brand {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.3rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+.kt-footer-brand .kt-logo {
+  color: var(--kt-accent);
+}
+.kt-footer-desc {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  max-width: 21rem;
+}
+.kt-footer-title {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.kt-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kt-footer-links li {
+  margin-bottom: 0.55rem;
+}
+.kt-footer-links a {
+  color: #a6a9b3;
+  text-decoration: none;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+.kt-footer-links a:hover {
+  color: var(--kt-accent);
+  padding-left: 4px;
+}
+.kt-footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.kt-footer-contact li {
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+}
+.kt-footer-contact i {
+  color: var(--kt-accent);
+  margin-top: 2px;
+}
+.kt-social {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #d7d8dd;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  transition: all 0.2s ease;
+}
+.kt-social:hover {
+  background: var(--kt-accent);
+  color: var(--kt-ink);
+  transform: translateY(-3px);
+}
+.kt-footer-hr {
+  border-color: rgba(255, 255, 255, 0.1);
+  margin: 40px 0 0;
+}
+.kt-footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  justify-content: space-between;
+  padding: 18px 0;
+  font-size: 0.85rem;
+}
+.kt-footer-bottom a {
+  color: var(--kt-accent);
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Animasyonlar
+   -------------------------------------------------------------------------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .kt-slide-caption {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Yönetim paneli küçük ek stiller
+   -------------------------------------------------------------------------- */
+.kt-brand-mark .kt-logo {
+  color: var(--kt-charcoal);
+}
+.kt-tablo-img {
+  width: 56px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.kt-dosya-liste:empty {
+  display: none;
+}
+.kt-dosya-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.kt-dosya-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--kt-bg-alt);
+  border: 1px dashed var(--kt-border);
+  border-radius: 10px;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.86rem;
+}
+.kt-badge-demo {
+  font-size: 0.66rem;
+}
+.kt-giris-kart {
+  border-top: 4px solid var(--kt-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Küçük ekran ayarları
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .kt-slide {
+    padding: 48px 0 72px;
+    text-align: center;
+  }
+  .kt-slide-metin {
+    margin: 0 auto 1rem;
+  }
+  .kt-slide-img {
+    height: 260px;
+  }
+  .kt-section {
+    padding: 52px 0;
+  }
+  .kt-nav .nav-link.active::after {
+    left: 0.9rem;
+    right: auto;
+    width: 2.2rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sekmeler
+   -------------------------------------------------------------------------- */
+.nav-tabs .nav-link {
+  color: #3f424a;
+}
+.nav-tabs .nav-link:hover {
+  color: var(--kt-ink);
+}
+.nav-tabs .nav-link.active {
+  color: var(--kt-ink);
+  font-weight: 700;
+  border-color: var(--kt-border) var(--kt-border) #fff;
+  border-bottom: 3px solid var(--kt-accent);
+}

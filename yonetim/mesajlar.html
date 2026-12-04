@@ -1,0 +1,468 @@
+<!doctype html>
+
+<html
+  lang="tr"
+  class="light-style layout-menu-fixed layout-compact"
+  data-assets-path="../assets/"
+  data-template="vertical-menu-template-free">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mesaj Kutusu | 3DTYS Yönetim</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/katman/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/vendor/fonts/iconify-icons.css" />
+    <link rel="stylesheet" href="../assets/vendor/css/core.css" />
+    <link rel="stylesheet" href="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+    <link rel="stylesheet" href="../assets/css/katman.css" />
+    <!-- Helpers -->
+    <script src="../assets/vendor/js/helpers.js"></script>
+    <script src="../assets/js/config.js"></script>
+  </head>
+
+  <body>
+    <!-- Layout wrapper -->
+    <div class="layout-wrapper layout-content-navbar">
+      <div class="layout-container">
+        <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+          <div class="app-brand demo">
+            <a href="index.html" class="app-brand-link">
+              <span class="app-brand-logo demo kt-brand-mark"><svg class="kt-logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="currentColor"><path d="M20 3 L35 10.5 L20 18 L5 10.5 Z"/><path d="M5 17 L20 24.5 L35 17 L35 21 L20 28.5 L5 21 Z" opacity="0.68"/><path d="M5 24.5 L20 32 L35 24.5 L35 27.5 L20 35 L5 27.5 Z" opacity="0.4"/></g></svg></span>
+              <span class="app-brand-text demo menu-text fw-bold ms-2">3DTYS Panel</span>
+            </a>
+            <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto">
+              <i class="bx bx-chevron-left d-block d-xl-none align-middle"></i>
+            </a>
+          </div>
+          <div class="menu-divider mt-0"></div>
+          <div class="menu-inner-shadow"></div>
+          <ul class="menu-inner py-1">
+          <li class="menu-item">
+            <a href="index.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-home-smile"></i>
+              <div class="text-truncate" data-i18n="Gösterge Paneli">Gösterge Paneli</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="urunler.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-package"></i>
+              <div class="text-truncate" data-i18n="Ürün Yönetimi">Ürün Yönetimi</div>
+              
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="duyurular.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-megaphone"></i>
+              <div class="text-truncate" data-i18n="Duyuru Yönetimi">Duyuru Yönetimi</div>
+              <span class="badge rounded-pill bg-danger ms-auto">3</span>
+            </a>
+          </li>
+          <li class="menu-item active open">
+            <a href="mesajlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-envelope"></i>
+              <div class="text-truncate" data-i18n="Mesaj Kutusu">Mesaj Kutusu</div>
+              <span class="badge rounded-pill bg-danger ms-auto">6</span>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="ayarlar.html" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-cog"></i>
+              <div class="text-truncate" data-i18n="Site Ayarları">Site Ayarları</div>
+              
+            </a>
+          </li>
+            <li class="menu-header mt-3"><span class="menu-header-text">Site</span></li>
+            <li class="menu-item">
+              <a href="../index.html" class="menu-link" target="_blank">
+                <i class="menu-icon tf-icons bx bx-monitor"></i>
+                <div class="text-truncate">Siteyi Görüntüle</div>
+              </a>
+            </li>
+            <li class="menu-item">
+              <a href="giris.html" class="menu-link">
+                <i class="menu-icon tf-icons bx bx-log-out"></i>
+                <div class="text-truncate">Çıkış</div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Layout page -->
+        <div class="layout-page">
+        <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme" id="layout-navbar">
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)" aria-label="Menüyü aç/kapat">
+              <i class="bx bx-menu bx-sm"></i>
+            </a>
+          </div>
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <div class="navbar-nav align-items-center">
+              <div class="nav-item d-flex align-items-center">
+                <i class="bx bx-search fs-4 lh-0"></i>
+                <input type="text" class="form-control border-0 shadow-none ps-1 ps-sm-2" placeholder="Panelde ara..."
+                       aria-label="Panelde ara..." />
+              </div>
+            </div>
+            <ul class="navbar-nav flex-row align-items-center ms-auto">
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle hide-arrow p-0" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="position-relative d-inline-block">
+                    <i class="bx bx-bell bx-md"></i>
+                    <span class="badge rounded-pill badge-notifications badge-notifications-dot bg-danger"></span>
+                  </span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><h6 class="dropdown-header">Bildirimler</h6></li>
+                  <li><a class="dropdown-item" href="mesajlar.html">6 yeni müşteri mesajı</a></li>
+                  <li><a class="dropdown-item" href="urunler.html">3 üründe stok kritik</a></li>
+                  <li><a class="dropdown-item" href="duyurular.html">1 duyuru taslakta bekliyor</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown ms-3">
+                <a class="nav-link dropdown-toggle hide-arrow p-0 d-flex align-items-center gap-2" href="javascript:void(0);" data-bs-toggle="dropdown" aria-expanded="false">
+                  <span class="avatar avatar-sm bg-label-primary"><span class="avatar-initial rounded-circle bg-label-primary">YÖ</span></span>
+                  <span class="d-none d-xl-inline">Yönetici</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-user me-2"></i>Profilim</a></li>
+                  <li><a class="dropdown-item" href="ayarlar.html"><i class="bx bx-cog me-2"></i>Ayarlar</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="giris.html"><i class="bx bx-log-out me-2"></i>Çıkış</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+          <!-- Content wrapper -->
+          <div class="content-wrapper">
+            <!-- Content -->
+            <div class="container-xxl flex-grow-1 container-p-y">
+              <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <div>
+                  <h4 class="py-3 mb-1"><span class="text-muted fw-light">Yönetim /</span> Mesaj Kutusu</h4>
+                  <p class="text-muted mb-0">İletişim sayfasındaki şikayet ve öneri formundan gelen mesajlar burada listelenir.</p>
+                </div>
+                <div class="d-flex gap-2"><span class="badge rounded-pill bg-label-danger">2 yeni mesaj</span></div>
+              </div>
+                <div class="row g-3 mb-3" role="group" aria-label="Mesaj filtreleri">
+                  <div class="col-auto">
+                    <button type="button" class="btn btn-sm btn-primary rounded-pill kt-msg-filter active" data-filter="tumu">Tümü</button>
+                    <button type="button" class="btn btn-sm btn-outline-primary rounded-pill kt-msg-filter" data-filter="yeni">Yeni</button>
+                    <button type="button" class="btn btn-sm btn-outline-primary rounded-pill kt-msg-filter" data-filter="okundu">Okundu</button>
+                    <button type="button" class="btn btn-sm btn-outline-primary rounded-pill kt-msg-filter" data-filter="cozuldu">Çözüldü</button>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="card-header"><h5 class="mb-0">Gelen Kutusu — Şikayet & Öneri Formu Mesajları</h5></div>
+                  <div class="table-responsive">
+                    <table class="table table-hover mb-0" id="ktMesajTablo">
+                      <thead>
+                        <tr><th>Gönderen</th><th>Konu</th><th>Tarih</th><th>Durum</th><th>İşlem</th></tr>
+                      </thead>
+                      <tbody class="table-border-bottom-0">
+                    <tr data-durum="yeni">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">EK</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Elif Kaya</div>
+                            <small class="text-muted">elif.kaya@ornek.com</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>K40 Pro kurulum randevusu</td>
+                      <td class="text-nowrap">3 Aralık 2026</td>
+                      <td><span class="badge rounded-pill bg-label-danger text-capitalize">yeni</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m1">Oku</button>
+                      </td>
+                    </tr>                    <tr data-durum="yeni">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">MD</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Murat Demir</div>
+                            <small class="text-muted">murat.demir@ornek.com</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>PETG baskıda tabaka ayrılması</td>
+                      <td class="text-nowrap">2 Aralık 2026</td>
+                      <td><span class="badge rounded-pill bg-label-danger text-capitalize">yeni</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m2">Oku</button>
+                      </td>
+                    </tr>                    <tr data-durum="okundu">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">ZA</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Zeynep Arslan</div>
+                            <small class="text-muted">zeynep@okul.k12.tr</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>Okulumuza 2 yazıcı teklifi</td>
+                      <td class="text-nowrap">30 Kasım 2026</td>
+                      <td><span class="badge rounded-pill bg-label-warning text-capitalize">okundu</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m3">Oku</button>
+                      </td>
+                    </tr>                    <tr data-durum="okundu">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">AŞ</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Ahmet Şen</div>
+                            <small class="text-muted">ahmetsen@ornek.com</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>Atölye kaydı faturası</td>
+                      <td class="text-nowrap">28 Kasım 2026</td>
+                      <td><span class="badge rounded-pill bg-label-warning text-capitalize">okundu</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m4">Oku</button>
+                      </td>
+                    </tr>                    <tr data-durum="cozuldu">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">SY</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Selin Yıldız</div>
+                            <small class="text-muted">selin.yildiz@ornek.com</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>PEI plaka uyumluluğu</td>
+                      <td class="text-nowrap">25 Kasım 2026</td>
+                      <td><span class="badge rounded-pill bg-label-success text-capitalize">cozuldu</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m5">Oku</button>
+                      </td>
+                    </tr>                    <tr data-durum="cozuldu">
+                      <td>
+                        <div class="d-flex align-items-center">
+                          <span class="avatar avatar-sm me-3">
+                            <span class="avatar-initial rounded-circle bg-label-primary">BÇ</span>
+                          </span>
+                          <div>
+                            <div class="fw-semibold">Burak Çelik</div>
+                            <small class="text-muted">burak@bayi.com</small>
+                          </div>
+                        </div>
+                      </td>
+                      <td>Bayi siparişinde fiyat listesi</td>
+                      <td class="text-nowrap">20 Kasım 2026</td>
+                      <td><span class="badge rounded-pill bg-label-success text-capitalize">cozuldu</span></td>
+                      <td>
+                        <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#msg-m6">Oku</button>
+                      </td>
+                    </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              <div class="modal fade" id="msg-m1" tabindex="-1" aria-labelledby="msg-m1-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m1-b">K40 Pro kurulum randevusu</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Elif Kaya</span>
+                          <small class="text-muted d-block">elif.kaya@ornek.com</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-danger text-capitalize">yeni</span>
+                      </div>
+                      <p>Merhaba, dün aldığım K40 Pro'nun kurulum eğitimi için randevu almak istiyorum. Hafta içi akşam saatleri uygun olur mu?</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:elif.kaya@ornek.com?subject=Re: K40 Pro kurulum randevusu&amp;body=Merhaba Elif,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m1" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="msg-m2" tabindex="-1" aria-labelledby="msg-m2-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m2-b">PETG baskıda tabaka ayrılması</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Murat Demir</span>
+                          <small class="text-muted d-block">murat.demir@ornek.com</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-danger text-capitalize">yeni</span>
+                      </div>
+                      <p>PETG ile büyük parçalarda tabakalar ayrılıyor. Kabin ısısını 60 derece yaptım ama hala sorun var. Öneriniz nedir?</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:murat.demir@ornek.com?subject=Re: PETG baskıda tabaka ayrılması&amp;body=Merhaba Murat,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m2" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="msg-m3" tabindex="-1" aria-labelledby="msg-m3-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m3-b">Okulumuza 2 yazıcı teklifi</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Zeynep Arslan</span>
+                          <small class="text-muted d-block">zeynep@okul.k12.tr</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-warning text-capitalize">okundu</span>
+                      </div>
+                      <p>Okulumuzun robotik kulübü için 2 adet K20 Mini ve 10 spool PLA+ teklifi almak istiyoruz. Edu indirimi uygulanır mı?</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:zeynep@okul.k12.tr?subject=Re: Okulumuza 2 yazıcı teklifi&amp;body=Merhaba Zeynep,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m3" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="msg-m4" tabindex="-1" aria-labelledby="msg-m4-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m4-b">Atölye kaydı faturası</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Ahmet Şen</span>
+                          <small class="text-muted d-block">ahmetsen@ornek.com</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-warning text-capitalize">okundu</span>
+                      </div>
+                      <p>Aralık atölyesine kayıt oldum, faturamı e-posta ile alabilir miyim?</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:ahmetsen@ornek.com?subject=Re: Atölye kaydı faturası&amp;body=Merhaba Ahmet,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m4" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="msg-m5" tabindex="-1" aria-labelledby="msg-m5-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m5-b">PEI plaka uyumluluğu</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Selin Yıldız</span>
+                          <small class="text-muted d-block">selin.yildiz@ornek.com</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-success text-capitalize">cozuldu</span>
+                      </div>
+                      <p>2022 model başka marka yazıcım var, 220x220 PEI plaka uyumlu olur mu? Teşekkürler, sorunum çözüldü.</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:selin.yildiz@ornek.com?subject=Re: PEI plaka uyumluluğu&amp;body=Merhaba Selin,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m5" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="msg-m6" tabindex="-1" aria-labelledby="msg-m6-b" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h5 class="modal-title" id="msg-m6-b">Bayi siparişinde fiyat listesi</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div>
+                          <span class="fw-semibold">Burak Çelik</span>
+                          <small class="text-muted d-block">burak@bayi.com</small>
+                        </div>
+                        <span class="badge rounded-pill bg-label-success text-capitalize">cozuldu</span>
+                      </div>
+                      <p>Yeni dönem bayi fiyat listesini paylaşabilir misiniz? Teşekkürler.</p>
+                    </div>
+                    <div class="modal-footer">
+                      <a href="mailto:burak@bayi.com?subject=Re: Bayi siparişinde fiyat listesi&amp;body=Merhaba Burak,%0D%0A" class="btn btn-outline-primary btn-sm">
+                        <i class='bx bx-envelope me-1'></i>E-posta ile Cevapla
+                      </a>
+                      <button type="button" class="btn btn-success btn-sm" data-msg-durum="cozuldu" data-msg-id="m6" data-bs-dismiss="modal">Çözüldü İşaretle</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- / Content -->
+            <footer class="content-footer footer bg-footer-theme">
+              <div class="container-xxl footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
+                <div class="mb-2 mb-md-0">
+                  © <span class="kt-year">2026</span> 3DTYS — Yönetim Paneli (TBL303 projesi), made with ❤️ by
+                  <a href="https://themeselection.com" target="_blank" class="footer-link">ThemeSelection</a>
+                </div>
+                <div class="d-none d-lg-inline-block">
+                  <a href="../index.html" class="footer-link me-4" target="_blank">Siteyi Görüntüle</a>
+                  <a href="https://themeselection.com/license/" class="footer-link" target="_blank">License</a>
+                </div>
+              </div>
+            </footer>
+            <div class="content-backdrop fade"></div>
+          </div>
+          <!-- Content wrapper -->
+        </div>
+        <!-- / Layout page -->
+      </div>
+
+      <!-- Overlay -->
+      <div class="layout-overlay layout-menu-toggle"></div>
+    </div>
+    <!-- / Layout wrapper -->
+    <script src="../assets/vendor/libs/popper/popper.js"></script>
+    <script src="../assets/vendor/js/bootstrap.js"></script>
+    <script src="../assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+    <script src="../assets/vendor/js/menu.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/katman-admin.js"></script>
+  </body>
+</html>
