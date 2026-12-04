@@ -19,8 +19,8 @@ python -m http.server 8000
 # tarayıcıda: http://localhost:8000
 ```
 
-Canlı sunum için: GitHub Pages, Netlify, InfinityFree veya benzeri bir hosting'e
-klasörün içeriğini yüklemen yeterli.
+Canlı sunum: GitHub Pages — **https://ardagungor-dev.github.io/3dtys-webtasarim/**
+(repo: https://github.com/ardagungor-dev/3dtys-webtasarim)
 
 ## Sayfa Haritası
 
@@ -75,7 +75,7 @@ klasörün içeriğini yüklemen yeterli.
 1. ~~Footer'daki tasarımcı bilgisi~~ TAMAM — Arda Başar Güngör — 241307064 yazıyor.
 2. **Excel listesine kaydet:** öğrenci no, ad-soyad, site URL'i (hosting sonrası),
    şablon adı (Sneat) + şablon URL'i.
-3. **Canlı sunucuya yükle** (GitHub Pages önerilir: klasörü repoya at, Pages'i aç).
+3. ~~**Canlı sunucuya yükle**~~ TAMAM — GitHub Pages yayında: https://ardagungor-dev.github.io/3dtys-webtasarim/
 4. **Zip'i** Gdrive/OneDrive'a yükle, linkini raporda adının altına ekle.
 5. **Raporu** verilen formatta hazırla: şablon seçimi, özelleştirme süreci, zorluklar.
    Yukarıdaki eşleme tablosu raporun iskeleti olarak kullanılabilir.
