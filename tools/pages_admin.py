@@ -472,7 +472,7 @@ def ayarlar_body():
                           </div>
                           <div class="col-md-6">
                             <label class="form-label" for="sRenk">Marka Rengi</label>
-                            <input type="color" class="form-control form-control-color w-100" id="sRenk" value="#6e56cf" />
+                            <input type="color" class="form-control form-control-color w-100" id="sRenk" value="#f2b90d" />
                           </div>
                           <div class="col-12">
                             <label class="form-label" for="sTel">Telefon</label>
